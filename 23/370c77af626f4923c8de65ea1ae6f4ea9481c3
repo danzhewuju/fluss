@@ -1,0 +1,23 @@
+fluss-spark/fluss-spark-common/src/main/scala/org/apache/fluss/spark/utils/LogChangesIterator.scala
+  s_45df5710096a3a::t_4afe27a48eacd6 37,80,84-90,96
+fluss-spark/fluss-spark-ut/src/test/scala/org/apache/fluss/spark/SparkPrimaryKeyTableReadTest.scala
+  s_45df5710096a3a::t_deee124e51bce2 23
+  s_45df5710096a3a::t_8e0c230abbe2e5 144-164,167-169
+  s_45df5710096a3a::t_9f168ddb7f844a 165-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "23370c77af626f4923c8de65ea1ae6f4ea9481c3",
+  "prompts": {},
+  "sessions": {
+    "s_45df5710096a3a": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-b2d51eb3-bc84-4293-8829-41658f76f14b",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
