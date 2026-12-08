@@ -1,0 +1,21 @@
+fluss-common/src/test/java/org/apache/fluss/utils/PartitionUtilsTest.java
+  s_1f821850a1ad77::t_762c5cf1c09130 368-395
+fluss-common/src/main/java/org/apache/fluss/utils/PartitionUtils.java
+  s_1f821850a1ad77::t_5e18112a529bbd 124-126,152-153,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "5bcee924623221759a6521331ddbbc3fee13f3c5",
+  "prompts": {},
+  "sessions": {
+    "s_1f821850a1ad77": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-765f71f9-1b4e-4030-bc03-4f6f7c62a785",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}
