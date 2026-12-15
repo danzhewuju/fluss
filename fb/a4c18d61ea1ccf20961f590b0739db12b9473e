@@ -1,0 +1,22 @@
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/FlinkTableSource.java
+  s_fa4514462c6bed::t_133fbf99cd0229 27-28,361-362,946-960,967
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/FlinkTableSourceBatchITCase.java
+  s_fa4514462c6bed::t_a98ca6d84787e3 576-580,583,586-596,600-603
+  s_fa4514462c6bed::t_c0eb579adf2f0c 581-582,584-585,597-599
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "fba4c18d61ea1ccf20961f590b0739db12b9473e",
+  "prompts": {},
+  "sessions": {
+    "s_fa4514462c6bed": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-0a066539-cbe4-49e2-a820-6952bcfa135c",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}
