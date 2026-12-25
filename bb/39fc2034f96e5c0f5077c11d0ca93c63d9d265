@@ -1,0 +1,22 @@
+fluss-spark/fluss-spark-ut/src/test/scala/org/apache/fluss/spark/SparkPrimaryKeyTableReadTest.scala
+  s_46a54577e3d2ce::t_485e68edb1188f 21,146-170,183
+fluss-spark/fluss-spark-common/src/main/scala/org/apache/fluss/spark/utils/LogChangesIterator.scala
+  s_46a54577e3d2ce::t_eae47aaa26d230 81-83
+  s_46a54577e3d2ce::t_67dbed535763e1 66,85-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "bb39fc2034f96e5c0f5077c11d0ca93c63d9d265",
+  "prompts": {},
+  "sessions": {
+    "s_46a54577e3d2ce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ad19-0453-7011-96f5-81fd967c4732",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}
