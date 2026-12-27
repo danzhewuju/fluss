@@ -1,0 +1,31 @@
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/FlinkTableSourceBatchITCase.java
+  s_fa4514462c6bed::t_c0eb579adf2f0c 581-582,584-585,597-599
+  s_fa4514462c6bed::t_a98ca6d84787e3 576-580,583,586-596,600-603
+fluss-lake/fluss-lake-paimon/src/test/java/org/apache/fluss/lake/paimon/flink/FlinkUnionReadLimitITCase.java
+  s_fa4514462c6bed::t_00936c56d01390 1-67,71-98
+  s_fa4514462c6bed::t_e389c9be28809b 68-70
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/FlinkTableSource.java
+  s_fa4514462c6bed::t_fd4506fe29655d 383
+  s_fa4514462c6bed::t_133fbf99cd0229 27-28,372-382,384-388,1026
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "369f8f469e68c027a76779bf2d8a30eeebfc0d35",
+  "prompts": {},
+  "humans": {
+    "h_0e4df4cac8ea31": {
+      "author": "Alex <danyuhao@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_fa4514462c6bed": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-0a066539-cbe4-49e2-a820-6952bcfa135c",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
