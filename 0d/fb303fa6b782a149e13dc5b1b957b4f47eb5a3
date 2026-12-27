@@ -1,0 +1,1586 @@
+fluss-rpc/src/test/java/org/apache/fluss/rpc/protocol/ApiKeysTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 57-58
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/PositionDeletesWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-191
+fluss-server/src/main/java/org/apache/fluss/server/index/PutIndexRequestFactory.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-131
+fluss-client/src/main/java/org/apache/fluss/client/tiering/TableBucketWriteResult.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38-46,69-74,82-84,92-138,170-182
+fluss-client/src/test/java/org/apache/fluss/client/security/acl/FlussAuthorizationITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27,31,41,47,85-86,88,91,112,712-790,1499-1526
+fluss-common/src/main/java/org/apache/fluss/cluster/Cluster.java
+  s_a3723a3d811ae2::t_09ab2956582e45 63-65,76-98,142-176,207,209-217,243-245,263-288,437-444
+fluss-rust/crates/fluss/src/client/table/remote_log.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 17,390,400,419-423,861,865,1044-1045,1051-1059,1194,1252
+fluss-server/src/test/java/org/apache/fluss/server/kv/SecondaryIndexTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-165
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/FlussSourceBuilderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,29,33,57-74
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergLakeCommitter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-22,24-26,30,32,38,40,44,46,48-51,54-56,58,65,68,71,81,85,87-89,91-97,99-113,133-135,149-172,174-223,225-288,290-323,325-328,330-349,351-409,425-427,432,434-435,471-475,484-488,494
+fluss-rust/crates/fluss/tests/integration/utils.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 21,326-342
+fluss-rust/bindings/elixir/lib/fluss/log_scanner.ex
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22-24,26-38,44,47-51,56-57,61-64,69-70,77-78,82-86,88-90,97-99,101-106,112-147,149-150,156-166,168-169,171-220
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/utils/FlinkConnectorOptionsUtilTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27-33,41,55-56,63-146
+fluss-gateway/Cargo.lock
+  s_a3723a3d811ae2::t_d5a1af9d23ba40 291-292,604-613,876-877,881,891,1738-1743,1778-1807,2258,2267-2278,2312-2320,2327-2348
+fluss-server/src/test/java/org/apache/fluss/server/replica/delay/DelayedFetchLogTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,70-73,388-391,427-431
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/state/TieringSplitStateTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 28,42-51,70-80
+fluss-server/src/test/java/org/apache/fluss/server/replica/CommitLakeTableSnapshotITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22-31,33,38,47,52-54,57-58,63-64,66-69,243-434
+fluss-client/src/main/java/org/apache/fluss/client/lookup/TableLookup.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22-23,30,33,43,50-59,67,75,88,101,114,172-177,183-223
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/CoordinatorService.java
+  s_a3723a3d811ae2::t_09ab2956582e45 51,64,178,228,269,298,740-754,869-876,879-882,888-889,895-904,937-951,1095-1097,1099-1102,1389,1392-1393,1450-1451,1455-1463,1485,1756-1758,1823,1838
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/FlinkTableSource.java
+  s_fa4514462c6bed::t_133fbf99cd0229 379-382,384-388,418,1025-1026
+  s_a3723a3d811ae2::t_09ab2956582e45 53,59,69,148,209,230,269,366-371,389-415,419-420,432,507,636-637,642-644,652-663,678,747-748
+  s_fa4514462c6bed::t_fd4506fe29655d 383
+fluss-common/src/main/java/org/apache/fluss/cluster/IndexMetadata.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-110
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexSourceReader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-375
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/committer/TieringCommitOperatorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,84,356-429,971-973
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/RowPosDeltaManifestTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-90
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/FilePosTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-82
+fluss-common/src/main/java/org/apache/fluss/lake/source/SupportsRowPositions.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-43
+fluss-common/src/main/java/org/apache/fluss/row/arrow/ArrowWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,47-48,53-54,56-57,105-106,167,257-259,292,347-356,399-457
+fluss-rust/bindings/elixir/guides/log_tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 31-36,50-56,58,62-65,67-68,71,73-82,87-103,105-106
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/catalog/FlinkTableFactory.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-22,27,36-37,40,42,44-45,47-48,54-55,74,80,108-110,120-123,125-126,128-132,178,198,216-217,221,237-241,254-286,307,319,327,406-437,459,506,511-512,521,556,561,569-605,608
+fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadataCache.java
+  s_a3723a3d811ae2::t_09ab2956582e45 180-218,613-619,640-662,830-846
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/sink/FlinkSink.java
+  s_a3723a3d811ae2::t_09ab2956582e45 276,302-303,316,337-338
+fluss-rust/bindings/elixir/lib/fluss/table_bucket.ex
+  s_a3723a3d811ae2::t_09ab2956582e45 1-32
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/utils/SequenceGroupOptions.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-99
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/RollingSstWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-174
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/RetractResult.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-100
+fluss-client/src/test/java/org/apache/fluss/client/write/VariantShreddingAccumulatorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 46,49,56,58,61,69-70,74-159,397,432-446,455-456
+fluss-rpc/src/main/java/org/apache/fluss/rpc/entity/PutIndexResultForBucket.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-55
+fluss-rust/bindings/elixir/native/fluss_nif/src/schema.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 102-106
+fluss-server/src/main/java/org/apache/fluss/server/kv/KvWriteProcessor.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,40,74,78,81,130-131,152-153,156-157,167,217,253-272,321,325-330,387,399,404-459,465-507,522,524,531,545,548,565-569,571-577,580,582-586,590,598,603,608,614-615,636,643-644,648-651,654-655,661-662,675-676,682-701,706-707,757-765
+fluss-trino/src/test/java/org/apache/fluss/trino/FlussPartitionPrunerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24-26,62,72-80,90-109,112-136,150,156,162,185-192,198-203,215,229,239,252,258-259
+fluss-flink/fluss-flink-1.20/src/test/java/org/apache/fluss/flink/source/Flink120SecondaryIndexVirtualTableITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-21
+fluss-client/src/main/java/org/apache/fluss/client/write/WriteBatch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 76-81,337-355
+fluss-gateway/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 52,155,159-160,195,200,202-203
+fluss-rust/crates/fluss/src/rpc/tls.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-445
+fluss-rust/crates/examples/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 196-197,202,235,366
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldIgnoreRetractAgg.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-66
+website/docs/maintenance/configuration.md
+  s_a3723a3d811ae2::t_09ab2956582e45 120-132,199-200,227-238,242,256-437,475-481
+fluss-common/src/main/java/org/apache/fluss/utils/FlussPaths.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,755-767
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/testutils/IndexedDeltaJoinTestHelper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-338
+helm/templates/sts-tablet.yaml
+  s_a3723a3d811ae2::t_09ab2956582e45 50-51,53
+fluss-client/src/test/java/org/apache/fluss/client/lookup/SecondaryIndexLookupITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-256
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexReplicatorAndSchedulerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-595
+fluss-rust/crates/fluss/src/client/write/broadcast.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 126-128,157-172,244-252,261-263,364,366,409,524,539,568
+website/docs/table-design/data-distribution/partitioning.md
+  s_a3723a3d811ae2::t_09ab2956582e45 35,40-57
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergLakeCommitterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 61,76-77,80-81,86-87,92-103,113-122,126-127,129,133,136-140,143,145-149,153,155-156,158-159,161-171,173-174,184
+fluss-rust/crates/fluss/src/client/write/writer_client.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 284
+fluss-rust/crates/fluss-lake/src/error.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 82-86
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/DeletionVectorSplitHandler.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-250
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/CoordinatorServiceOrphanRpcsITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 41-42,240-241,252,255,257-259,264-265
+fluss-rust/crates/fluss/src/client/table/kv_snapshot.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 22,242,292,300
+fluss-rust/crates/fluss/src/row/columnar.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 29,132-133
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/RowPosCheckpointManifestJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-89
+fluss-common/src/main/java/org/apache/fluss/record/DefaultKvRecord.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22,43,52-62,71-72,74-78,80-83,85-96,100-130,143,149-150,155-156,158-168,175,183-260,265,268-274,277-282,295-298
+fluss-server/src/test/java/org/apache/fluss/server/kv/deletionvectors/TestingLocalBucketDeltas.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-80
+fluss-server/src/main/java/org/apache/fluss/server/DynamicConfigManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,202
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/split/TieringSplitSerializerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31-33,57-58,83-84,96,132-133,136-149,156-166,189,203,220-230,242-252,273
+fluss-client/src/test/java/org/apache/fluss/client/table/PartitionBucketCountRescaleITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,29,33,36,50-52,54,76,80,99-196,261-262,503-557
+fluss-trino/src/main/java/org/apache/fluss/trino/FlussMetadataAccess.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,185,187-189,195-198
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/TypedUpsertWriterImpl.java
+  s_a3723a3d811ae2::t_09ab2956582e45 84-90
+fluss-rust/bindings/python/src/table.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1401-1403,1504-1506,1709-1711
+fluss-server/src/test/java/org/apache/fluss/server/kv/NamespacedKvStorageTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 78,1047-1049
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/Upsert.java
+  s_a3723a3d811ae2::t_09ab2956582e45 102-103
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/SecondaryIndexVirtualTableITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-232
+fluss-rust/crates/fluss/src/error.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 258-263
+fluss-server/src/test/java/org/apache/fluss/server/zk/ZooKeeperClientTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 69,1182,1185,1189,1202,1204,1206,1210,1213,1234,1250-1251,1254
+fluss-server/src/main/java/org/apache/fluss/server/log/LogTablet.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,73-74,119,132-133,227,232-244,371,383-406,590-612,792,794-798,911-918,924-925,1761
+fluss-client/src/test/java/org/apache/fluss/client/utils/ClientRpcMessageUtilsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,43,295-351
+fluss-server/src/main/java/org/apache/fluss/server/kv/partialupdate/PartialUpdaterCache.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,49-53,55-60,62-65,68-70
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/committer/TieringCommitterDeletionVectorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-464
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 47,208-209,219-222,229,318,339-341,348,686-689,692-696,700-703,709-713,717-721,738-741,746,749-750,767-773,781,793,805-869
+fluss-rust/bindings/cpp/src/types.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 49,132,222,678-681,734,807-821,837
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/UndoRecoveryITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,34,55,68-70,300-395,1133-1138,1147-1148
+fluss-rust/crates/fluss/src/client/write/mod.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 220,431,480-483,486-487
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/security/acl/FlinkAuthorizationITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,36,138-157
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/source/IcebergSplitSerializer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,25-26,39,79-88
+fluss-lake/fluss-lake-iceberg-1.12/src/main/java/org/apache/fluss/lake/iceberg/Iceberg112Adapter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,26-28,30-31,34-36,40-41,52
+fluss-client/src/test/java/org/apache/fluss/client/admin/FlussAdminTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,32,42,49-50,74,522-584
+fluss-server/src/main/java/org/apache/fluss/server/kv/rocksdb/RocksDBResourceContainer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32-33,109-110,208-232,235-257,265-270,325-330,370-371,506-517,526-527,532,534-535,539,548-551
+fluss-common/src/test/java/org/apache/fluss/row/arrow/ArrowWriterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,37,47-116,185,189-193
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/IndexesFlinkTableSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-61
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/DeletionVectorLogFilter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-98
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergLakeWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21-22,26,30,35,50,56,75-88,97,100,110-112,136-141,145,147,149-151,171-175
+fluss-rust/crates/fluss-lake/src/paimon/arrow_conversion.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 27,57,75-76,83-84,92-115,127,139,155,191,193,276-297,524-525
+website/docs/install-deploy/deploying-with-helm.md
+  s_a3723a3d811ae2::t_09ab2956582e45 1142-1146
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/TaskWriterFactory.java
+  s_a3723a3d811ae2::t_09ab2956582e45 28,33,41,45-48,50-59,61-69,71-94,97
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/utils/FlinkAggFunctionParser.java
+  s_a3723a3d811ae2::t_09ab2956582e45 44,58-70,82-84,88-103,111-114,116-118,131,144-147
+fluss-rust/bindings/cpp/test/test_utils.h
+  s_a3723a3d811ae2::t_09ab2956582e45 36-37,41-44
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/BaseTaskWriterAdapter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,32-36,38-40,44-51,56,59-62,64-65
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/DeltaTaskWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 29-30,43,52
+fluss-common/src/main/java/org/apache/fluss/config/ConfigOptions.java
+  s_a3723a3d811ae2::t_09ab2956582e45 61,982-1029,1797-1811,2138-2145,2401-2408,2660-2668,2732,2997-3018,3024-3025,3032-3034,3158-3159,3189-3192,3198-3199,3201,3207-3209,3211,3218-3219,3228,3230-3231,3233,3239-3241,3246,3248-3249
+fluss-common/src/main/java/org/apache/fluss/metadata/PhysicalTablePath.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,136-161
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/utils/SecondaryIndexOptions.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-132
+fluss-rust/crates/fluss/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 202-203,208,237,367
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvTabletTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-40,42,45-46,82-143
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/utils/TestingGoldenFiles.java
+  s_a3723a3d811ae2::t_09ab2956582e45 55,68-71,73-74,80-85,116-117,124,126,130-131,134,137,139-163,177-180,182-183,185-192,283-284,378-388
+fluss-rust/crates/fluss/src/predicate/binding.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 226
+fluss-rust/crates/fluss/src/record/variant.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-523
+fluss-rust/bindings/elixir/mix.exs
+  s_a3723a3d811ae2::t_09ab2956582e45 101-108
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/batch/KvBatchScanner.java
+  s_a3723a3d811ae2::t_09ab2956582e45 29,279-289
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/RollingSstWriterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-149
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergLakeTieringFactory.java
+  s_a3723a3d811ae2::t_09ab2956582e45 62-63,80
+fluss-common/src/main/java/org/apache/fluss/lake/source/LakeSplit.java
+  s_a3723a3d811ae2::t_09ab2956582e45 69-79
+fluss-client/src/test/java/org/apache/fluss/client/admin/FlussAdmin2ITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 29,31-32,36,39,51-52,94-117,431-481,487,489-496
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexReplicationManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-334
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/reader/FlinkSourceReader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 48,108,128
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/AutoPartitionManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,76,522,525-527,544,553,570
+fluss-client/src/main/java/org/apache/fluss/client/write/KvWriteBatch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27,56,70,83-84,87,97,116-120,125-127,131-136
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/lake/LakeFlinkCatalog.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27-28,191-207
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldLastValueAgg.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,41-59
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/catalog/FlinkCatalog.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,29,45,47,52-54,110,116,128,153-154,503-512,515,518-519,523,541,654-655,657-660,663-666,757-761,811-817,819,825,1096-1101,1111,1115,1190-1191,1211-1219,1221,1243,1276-1278,1321,1417-1464,1466
+website/community/dev/building.md
+  s_07d591abdc1f84::t_b3cea307d3db67 128
+  s_a3723a3d811ae2::t_09ab2956582e45 96-100,103-122
+fluss-server/src/main/java/org/apache/fluss/server/kv/IndexReplicationApplier.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-161
+fluss-server/src/test/java/org/apache/fluss/server/kv/deletionvectors/PositionIndexTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-114
+fluss-flink/fluss-flink-tiering/src/main/java/org/apache/fluss/flink/tiering/LakeTieringDecorator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,55-68
+fluss-common/src/main/java/org/apache/fluss/exception/InvalidKvMutationException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-41
+website/docs/apis/rust/installation.md
+  s_a3723a3d811ae2::t_09ab2956582e45 16-17,19-20,23-24,28-29,33-35,40,45,48
+fluss-server/src/test/java/org/apache/fluss/server/kv/snapshot/TestingCompletedKvSnapshotCommitter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 44,48-49,56
+fluss-client/src/test/java/org/apache/fluss/client/table/writer/MultiTableWriteRecordTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 48,57,66,78-82
+fluss-rust/bindings/cpp/test/test_union_read.cpp
+  s_a3723a3d811ae2::t_09ab2956582e45 1-227
+fluss-rust/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 341-342,348,408,605
+fluss-rust/crates/fluss/tests/integration/VariantInterop.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-74
+fluss-client/src/main/java/org/apache/fluss/client/metadata/MetadataUpdater.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,30,35,38,58,60,62,69,136,165-182,264-311,326-346,352,394-396,577-592,607-615
+fluss-rust/crates/fluss/src/row/compacted/compacted_row_reader.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 198-204
+fluss-rust/bindings/python/src/utils.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 63
+fluss-flink/fluss-flink-tiering/src/test/java/org/apache/fluss/flink/tiering/TestLakeTieringDecorator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,25-26,36-38,47,52-65
+fluss-trino/src/test/java/org/apache/fluss/trino/FlussSplitManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 35,71,533,556,568-587,599
+fluss-client/src/main/java/org/apache/fluss/client/table/FlussTable.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33-34,36,40-41,43,65-68,83,118-154
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/FilePos.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-101
+fluss-lake/fluss-lake-iceberg-common/src/test/resources/golden/iceberg-write-result/v3-iceberg-1.12.json
+  s_a3723a3d811ae2::t_09ab2956582e45 1
+fluss-server/src/test/java/org/apache/fluss/server/kv/rowmerger/DefaultRowMergerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,25-28,31,35,38-39,41,43,45,128-314
+fluss-common/src/test/java/org/apache/fluss/utils/PartitionUtilsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,32,34,37-39,48,60,117-172
+fluss-server/src/test/java/org/apache/fluss/server/kv/IndexReplicationApplierTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-174
+fluss-server/src/main/java/org/apache/fluss/server/kv/rocksdb/RocksDBWriteBatchWrapper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 183-186
+fluss-server/src/test/java/org/apache/fluss/server/kv/deletionvectors/KvTabletDeletionVectorsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-573
+fluss-server/src/main/java/org/apache/fluss/server/kv/deletionvectors/PositionIndex.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-113
+fluss-rust/crates/fluss/src/client/table/scanner/consumer_group.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 241-242,282-283
+fluss-common/src/main/java/org/apache/fluss/record/KeyRecordBatch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,108-113,253-255
+helm/templates/configmap.yaml
+  s_a3723a3d811ae2::t_09ab2956582e45 26
+fluss-spark/fluss-spark-common/src/main/scala/org/apache/fluss/spark/tiering/TieringTask.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 92-96,168,214
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/FlinkTableSinkTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-170
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldSumAgg.java
+  s_a3723a3d811ae2::t_09ab2956582e45 87-160
+fluss-server/src/test/java/org/apache/fluss/server/kv/deletionvectors/DeletionVectorsTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-64
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/RecordWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,26,30-33,36,42,46,48,57-59,63
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/utils/SecondaryIndexOptionsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-105
+fluss-server/src/main/java/org/apache/fluss/server/log/FetchParamsBuilder.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,34,75-79,88-89
+fluss-rust/bindings/cpp/src/lib.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 20-23,255-264,333-398,413,550-569,714-716,902-910,935-936,1182-1188,1435,1468-1474,2909-2911,3009-3026,3047-3051,3146-3205,3653-3656,3796-3803,3945-3947,4056-4058,4168-4174
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/GenericRecordAppendOnlyWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,33-34,38,40,46,50-59,68
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexReplicationITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-730
+fluss-rust/DEVELOPMENT.md
+  s_a3723a3d811ae2::t_09ab2956582e45 5-10,98-100,108
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogTTLTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,146
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/TestingLakeTieringFactory.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38,40-43,57-59,75-79,86-88,122-125,128,132,134-135,137-145,151-163,171-172,180-195,202,217-218,260,286-287
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/TieringSplitReader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 34,44,55,57,83-84,97-98,122-124,142-143,188,212-231,233-251,253-331,379-387,392,411-423,513,599-604,606,623,625,641-687,698-712,717-721,786-787,794-796,802-805,807-813,820-821,835,844,859-860,863-892,900,905,959,1024,1042
+tools/releasing/test_generate_rust_license.py
+  s_a3723a3d811ae2::t_09ab2956582e45 40,54-57
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/utils/FlinkTestBase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,33-35,37,39,47-48,51,54-55,57-59,61,69,71,77-78,83,85-86,214-476
+fluss-server/src/test/java/org/apache/fluss/server/utils/TableDescriptorValidationTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,31-32,57,62,70-94,115,122-123,125-130,132-134,136-193,195-228,948-1042,1057-1067
+fluss-server/src/main/java/org/apache/fluss/server/zk/ZkSnapshotReader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-125
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/LakeIndexRegistration.java
+  s_a3723a3d811ae2::t_09ab2956582e45 10,19,21,23,25,28-29,31-32,34-35,37-56,59-68,72-74,76-84,87-95
+fluss-server/src/main/java/org/apache/fluss/server/replica/ReplicaWatermarkCheckpoints.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-111
+fluss-server/src/test/java/org/apache/fluss/server/kv/rowmerger/aggregate/FieldCollectionAggregatorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 46,66-161,272-330
+helm/templates/_jaas.tpl
+  s_a3723a3d811ae2::t_09ab2956582e45 160-204
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/testutils/TestAdminAdapter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 35,60,237-247,377-379
+fluss-common/src/test/java/org/apache/fluss/utils/json/ColumnJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-21,32,44,59-65,76-77,80-97
+fluss-server/src/main/java/org/apache/fluss/server/metadata/CoordinatorMetadataProvider.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,23,37,92-125
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/AppendOnlyTaskWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 28-29,39,45
+fluss-server/src/main/java/org/apache/fluss/server/kv/KvStateAccessor.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,107-117,164-165,170,174-175,188-190
+fluss-rust/bindings/cpp/BUILD.bazel
+  s_a3723a3d811ae2::t_09ab2956582e45 37-41,59-69,72,80,98-99,135,143,161-162,274-283,344-347
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/utils/FlinkAggFunctionParserTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,41-94
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvTabletTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 131,1163,1167-1169,1171,1175-1177,1179,1184,1710-1712,1717-1720,1778-1779,1781-1787
+website/docs/apis/python/installation.md
+  s_a3723a3d811ae2::t_09ab2956582e45 6-7,9-10,15-16,21-24,27,30-31,34-35
+fluss-lake/fluss-lake-iceberg-1.12/pom.xml
+  s_a3723a3d811ae2::t_09ab2956582e45 458,500-515
+fluss-rust/crates/fluss-lake/src/paimon/reader_tests.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 388-446
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/TableBucketWriteResultSerializerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,58-66,69,83,88,98-120,141-143,188
+website/docs/apis/cpp/example/log-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 38-40,43-46,55,69-71,82,87,102,110-111,115-118,124-125,133,137,141,149-296,298-308,312-353,366
+website/docs/apis/rust/example/index.md
+  s_a3723a3d811ae2::t_09ab2956582e45 6-8,11,15,35,37,45,49,56,59-62
+fluss-rust/crates/fluss/src/client/table/scanner.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 63,444,506,729,783,1571-1574,1624,1678,1692,1915-1917,1935,2774,3008-3009,3016-3022,3210-3213,3223,3259-3261,3302-3305,3311,3323-3338,3341,3349-3355,3384,3407,3417-3426,3466,3512,3629-3740,3932-3935,3938-3945,3962-4051,4056-4058,4118,4139-4147,4149-4150,4173-4177,4187,4236-4239,4251-4256,4385,4392,4512,4718,4851,4969,5011,5021-5158,5181,5476-5477,5518,5535-5536,5579,5599-5600,5719,5760,5767,5937,5955-5956,6284,6291
+fluss-server/src/main/java/org/apache/fluss/server/utils/ServerRpcMessageUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 68,93,176-177,202-203,229,233,256,262-263,286,728-735,737-744,1253-1258,1444-1469,1737-1750,2156-2158,2170,2179-2180,2415-2416,2444-2447,2886-2907
+fluss-server/src/main/java/org/apache/fluss/server/kv/KvRecoverHelper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 42,72-73,100-101,110-112,184-188,253
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/RemoteLogTablet.java
+  s_a3723a3d811ae2::t_09ab2956582e45 154,157,162,176
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/sink/FlinkTableSink.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-21,32,35,61-62,96-98,102-103,118-120,135-152,157-161,163,172,224-245,278-280,282-283,323-325
+website/docs/table-design/data-distribution/_category_.json
+  s_a3723a3d811ae2::t_09ab2956582e45 3
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/RowPosDeltaManifestJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-93
+fluss-common/src/main/java/org/apache/fluss/types/variant/VariantStatisticsCollector.java
+  s_a3723a3d811ae2::t_09ab2956582e45 90-91,93-95
+fluss-common/src/test/java/org/apache/fluss/utils/VarLengthUtilsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,29,32,35,51-79,158-168
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/FlussSinkITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,32,49-50,61,318-419
+fluss-server/src/test/java/org/apache/fluss/server/log/FetchParamsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 39
+fluss-rpc/src/main/java/org/apache/fluss/rpc/util/CommonRpcMessageUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,24,26,32,39,57-58,72-84,107-124,238-247,282-287,303-305
+fluss-server/src/test/java/org/apache/fluss/server/replica/KvRecoverFromRemoteLogITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 46,104,110,124,262-269
+.github/workflows/rust-license-and-format.yml
+  s_a3723a3d811ae2::t_09ab2956582e45 65-68,118
+fluss-common/src/test/java/org/apache/fluss/cluster/ClusterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 51-68
+fluss-common/src/main/java/org/apache/fluss/record/MutationType.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-68
+website/community/how-to-release/creating-a-fluss-release.mdx
+  s_a3723a3d811ae2::t_09ab2956582e45 857-864
+fluss-server/src/test/java/org/apache/fluss/server/tablet/TabletServiceITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,28,48,70,159,169-185
+fluss-server/src/main/java/org/apache/fluss/server/kv/rocksdb/RocksDBKv.java
+  s_a3723a3d811ae2::t_09ab2956582e45 43,571-576,643-644
+fluss-server/src/main/java/org/apache/fluss/server/zk/data/lake/LakeTableJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,47-49,61,100-104,147,150-155
+fluss-spark/fluss-spark-ut/src/test/scala/org/apache/fluss/spark/procedure/GetClusterConfigsProcedureTest.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 23-24,33,35-42,48-53,68-74,87-100,157-222
+website/docs/streaming-lakehouse/datalake-formats/iceberg.md
+  s_a3723a3d811ae2::t_09ab2956582e45 68-71,195-201,244,444,584,586-587,589-590,595
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldProductAgg.java
+  s_a3723a3d811ae2::t_09ab2956582e45 89-131
+fluss-rust/crates/fluss-test-cluster/src/certs.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-148
+website/docs/apis/python/example/configuration.md
+  s_a3723a3d811ae2::t_09ab2956582e45 28-43,59-76
+website/docs/apis/rust/example/configuration.md
+  s_a3723a3d811ae2::t_09ab2956582e45 22-37,52-98
+fluss-trino/src/test/java/org/apache/fluss/trino/TestFlussPredicateValues.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24-26,47,147-161,178,195
+fluss-client/src/main/java/org/apache/fluss/client/lookup/PrimaryKeyLookuper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 41,101-103
+fluss-server/src/main/java/org/apache/fluss/server/log/LogReadInfo.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22-23,30,33,35,40-42,45,48,59-62,65-66,69,74-81,89-90,95-96
+fluss-server/src/main/java/org/apache/fluss/server/zk/data/RecoverySnapshot.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-64
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/reader/FlinkSourceSplitReaderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 51,145,378,436,457,473,640,992
+fluss-common/src/main/java/org/apache/fluss/record/DefaultKvRecordBatch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,24,54-56,62,91-93,165-179,194-195,197-202,212-219,226-231,242-255
+fluss-common/src/test/java/org/apache/fluss/metadata/TableSchemaTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 39-92
+website/docs/apis/rust/upgrade-notes.md
+  s_a3723a3d811ae2::t_09ab2956582e45 9-14
+fluss-client/src/main/java/org/apache/fluss/client/lookup/PrefixKeyLookuper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 57,95-97,107-108
+fluss-common/src/main/java/org/apache/fluss/utils/PartitionNameConverters.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,32,42-48,51-68
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/GenericRecordDeltaWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 35-36,39,42,48-54,67,75
+fluss-rust/bindings/cpp/src/union_read.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-317
+fluss-rust/crates/fluss-test-cluster/src/lib.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 18-20,129,166-192,196,224,255-258,380-382,390-394,417,419-427,429,431,568-570,626-632,637-670,676-679,692,743-744
+fluss-rpc/src/main/java/org/apache/fluss/rpc/entity/FetchLogResultForBucket.java
+  s_a3723a3d811ae2::t_09ab2956582e45 39,42,51-52,58,61,71-83,92-93,100-110,117-119,127-135,140-141,175-185,202,207,211-222
+fluss-rpc/src/main/java/org/apache/fluss/rpc/gateway/TabletServerGateway.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33-34,59-60,128-131,263-272
+fluss-spark/fluss-spark-ut/src/test/scala/org/apache/fluss/spark/tiering/SparkTieringJobRunnerTest.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 23,188-204
+fluss-rust/bindings/elixir/test/log_scanner_test.exs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-60
+fluss-rust/crates/fluss/src/predicate/pb.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 85,223
+website/docs/engine-flink/options.md
+  s_a3723a3d811ae2::t_09ab2956582e45 60,71,102,106,114,137-138,142,162,170,190
+fluss-server/src/main/java/org/apache/fluss/server/kv/deletionvectors/DeletionVectorManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-296
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/bulkload/BulkLoadAuthorizationITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,51-52,137-167
+website/docs/apis/client-support-matrix.md
+  s_a3723a3d811ae2::t_09ab2956582e45 14,23-25,34-38,48,81,106-108,127,131-133
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/TieringSplitReaderDeletionVectorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-468
+website/docs/maintenance/operations/updating-configs.md
+  s_a3723a3d811ae2::t_09ab2956582e45 27,32-37,96,101-129,132
+fluss-rust/bindings/cpp/src/ffi_converter.hpp
+  s_a3723a3d811ae2::t_09ab2956582e45 138-139
+fluss-rust/crates/fluss/src/row/projected_row.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 27,150-151
+fluss-gateway/src/protocol/rest/datatype.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 24,115-118,189,241,336-338,489
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/sink/FlussSinkBuilder.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,45,218-225,250-251
+fluss-rust/bindings/cpp/README.md
+  s_a3723a3d811ae2::t_09ab2956582e45 7,9-10,76-77,143,158,233-281
+fluss-client/src/main/java/org/apache/fluss/client/FlussConnection.java
+  s_a3723a3d811ae2::t_09ab2956582e45 46,52-56,72-73,158-167,237-250,267-272
+fluss-server/src/test/java/org/apache/fluss/server/replica/ReplicaTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,27,29-30,33,37,45,52-53,56-58,60,64,70,74-77,80,82,96,102,113-115,141-144,147,156,160,171-327,456-461,869-1149,1359,1363-1367,1395,1398,1873-1874,1877-1879,1881,1883,1890,1918-1923
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/LakeTableHelperTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 19,23-26,31-36,39,45-46,48-49,51-52,60-61,63-66,72,74-75,77,116,135-136,152,189,204,213,219,233,248,262,267,288,293,312-319,330,351-789,791-792,795
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergTieringITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 265-266
+fluss-server/src/main/java/org/apache/fluss/server/metrics/group/IndexReplicationMetricGroup.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-161
+fluss-common/src/main/java/org/apache/fluss/exception/DeletionVectorsNotReadyException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 10,19,21,23-27,29,31-32
+fluss-common/src/main/java/org/apache/fluss/utils/InternalRowUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 143-213,226-228
+fluss-server/src/main/java/org/apache/fluss/server/utils/TableDescriptorValidation.java
+  s_a3723a3d811ae2::t_09ab2956582e45 35,61,92-93,136,150,159,205-210,303-352,370-379,422-437,468-473,538-539,543-544,549-552,574,580-582,599-633,786,870-877
+fluss-rust/crates/fluss/src/row/column_writer.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 38,74-79,129,135,166,220-232,382-383,393,395,402,413,433-434,436,438,512-520,522,530-535,538,552,632-641,649,683-692,764-775,912,961-962,971-981,1046,1087,1099,1109,1113,1120-1123,1415-1427
+website/docs/engine-flink/lookups.md
+  s_a3723a3d811ae2::t_09ab2956582e45 301-312
+fluss-client/src/main/java/org/apache/fluss/client/lookup/Lookuper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 28-29,48-49
+fluss-server/src/test/java/org/apache/fluss/server/tablet/TestTabletServerGateway.java
+  s_a3723a3d811ae2::t_09ab2956582e45 49-50,102-103,211-215,223-226
+website/docs/engine-flink/delta-joins.mdx
+  s_a3723a3d811ae2::t_09ab2956582e45 128-132,150-215,255,277,296
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/FlussSourceBuilder.java
+  s_a3723a3d811ae2::t_09ab2956582e45 39,101,109-122,517-531,537
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/enumerator/TieringSourceEnumeratorSchedulingTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 86-87,364
+fluss-rust/crates/fluss/src/row/variant.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-350
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/IcebergVersionAdapter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-41
+fluss-flink/fluss-flink-tiering/src/test/java/org/apache/fluss/flink/tiering/TieringFailoverITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,42,59,79,81,89-99
+fluss-common/src/main/java/org/apache/fluss/config/FlussConfigUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 39-40,52,75-81
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergWriteResultJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21-22,33-34,53-54,66,81,118-124,130-140,163
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldAggregator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,73-87
+fluss-common/src/main/java/org/apache/fluss/lake/committer/LakeBaseChangedException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-39
+.github/workflows/client-integration.yml
+  s_a3723a3d811ae2::t_09ab2956582e45 72-75,210,256,305,359,384,402-404,406,419-420,424,427,467
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/DeletionVectorTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-37
+fluss-rust/crates/fluss/src/rpc/message/authenticate.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 69-78,142-149
+fluss-server/src/test/java/org/apache/fluss/server/kv/deletionvectors/PendingDeletesTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-249
+fluss-flink/fluss-flink-tiering/src/test/java/org/apache/fluss/flink/tiering/FlussLakeTieringTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 41
+fluss-server/src/main/java/org/apache/fluss/server/zk/data/lake/LakeTable.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,110,112,227-230,235-246,250-256,271-278,318-319,324-325
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/utils/PushdownUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 95
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/MetadataManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 95,988-993,1482-1495,1540,1587
+fluss-trino/src/test/java/org/apache/fluss/trino/TestingScanTable.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,82-84
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexBufferBudget.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-162
+fluss-kafka/src/test/java/org/apache/fluss/kafka/backend/produce/GatewayKafkaProduceBackendTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 43,232
+fluss-rust/crates/fluss/tests/integration/log_table.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1880-1978,2072-2118
+fluss-server/src/main/java/org/apache/fluss/server/kv/deletionvectors/RocksDBInstance.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-133
+fluss-common/src/main/java/org/apache/fluss/metadata/AggFunction.java
+  s_a3723a3d811ae2::t_09ab2956582e45 63-77,98-119
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/source/IcebergSplitSerializerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 111-113,120,134-136,202-209
+fluss-rust/bindings/cpp/build.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 19-23
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/FlussPositionIndexStoreFormatTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-204
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/IndexFlinkTableSourceTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-229
+fluss-server/src/test/java/org/apache/fluss/server/replica/AdjustIsrTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 28,84-89,104-109,328-333
+fluss-server/src/test/java/org/apache/fluss/server/kv/rowmerger/AggregateRowMergerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23-24,27,34,39-41,45,164-195,1139-1358
+website/docs/apis/cpp/example/consumer-groups.md
+  s_a3723a3d811ae2::t_09ab2956582e45 2,4,6-9,11,13-15,17,20,22-25,27,29,31-33,38-40,43-47,50,53-54,56,58-61,64-68,70-80,82,84,87-88,90-91,94,96,98,100-102,105-110,114-117,119,122-124,126-128,130,132-134,137-140,143-146,148,150-151,154-162,166-168
+fluss-rust/crates/fluss/src/row/view.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 33,124-126,200,299,444-446,594-613
+fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/LogScannerITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-22,24,27,29,32-35,51,53-54,56-60,64,77,88,90-91,101-372
+fluss-common/src/main/java/org/apache/fluss/metadata/Schema.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,42,45,73,89-90,105-108,121-122,159-172,190-201,294,313,319-325,349,356,367-368,380,574-608,770-771,779-853,1252-1317
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/FlussSourceLeaseTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-233
+fluss-trino/src/main/java/org/apache/fluss/trino/FlussLogPredicateConverter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 60-61,67
+website/docs/apis/python/example/log-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 27,41-49,51-64,88,91-96,99-100,103,111-113,115-116,125-146,149-173,176-177,196-213,229,246-250
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/FlinkTableSourceFilterPushDownTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,96,207,408,510,712,893,965,1063
+fluss-trino/src/main/java/org/apache/fluss/trino/FlussPartitionPruner.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22-24,26-27,40,44,53-54,56-58,61,64-68,71-73
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexSenderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-458
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/serializer/RowDataSerializationSchemaTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-66
+fluss-rust/crates/fluss/src/row/field_getter.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 64,176-178,189,226
+fluss-rust/crates/fluss/src/metadata/json_serde.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 52,106,251
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergPartitionSpecValidator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38
+website/docs/apis/cpp/example/index.md
+  s_a3723a3d811ae2::t_09ab2956582e45 6-8,12,15-20,27,30,40,42,46,49,54-56,60-61,63,69,73-77
+fluss-server/src/main/java/org/apache/fluss/server/entity/CommitLakeTableSnapshotsData.java
+  s_a3723a3d811ae2::t_09ab2956582e45 61-62,69-70,79-80,156-158,163-164,169,186-189
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/DeletionVectorCompaction.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-399
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/FlinkTableSinkITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,72,1880-2119,2530-2623
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/DeletionVectorTaskWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-372
+fluss-lake/fluss-lake-paimon/src/test/java/org/apache/fluss/lake/paimon/tiering/PaimonTieringTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 87,105,324-335
+fluss-rust/crates/fluss/src/row/datum.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 84-85,189-192,1099-1116,1300-1306
+fluss-client/src/test/java/org/apache/fluss/client/write/PartitionedTableTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-141
+fluss-common/src/main/java/org/apache/fluss/lake/writer/DuplicatePrimaryKeyException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-39
+fluss-rust/crates/fluss/tests/integration/kv_table.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 195-274
+website/docs/apis/cpp/api-reference.md
+  s_a3723a3d811ae2::t_09ab2956582e45 22,24-27,32-34,48-49,150,159,167-199,202-205,210,213-216,219-242,249-253,261,264-265,273-414,417,423-424,426,443-497,516-522,535,537,539-540,542-662,737-749,772,800,889,912,1093,1249-1250
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/IcebergLakeCatalog.java
+  s_a3723a3d811ae2::t_09ab2956582e45 40,97-105
+fluss-server/src/test/java/org/apache/fluss/server/replica/IndexReplicationActivationTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-339
+fluss-server/src/main/java/org/apache/fluss/server/zk/data/lake/LakeIndexRegistrationJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-77
+fluss-server/src/main/java/org/apache/fluss/server/kv/snapshot/CompletedSnapshotStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25-27,38,49,82-83,92-94,96-97,101-102,120,132-146,156,163-164,201-210,213-214,216-242,246-252,254-255,258,261,265,267,271-273,282-286,289-293,297-299,302,313-317,327,338-339,349,351,365-369,376,378,382,409-422
+fluss-server/src/main/java/org/apache/fluss/server/replica/delay/DelayedOperationManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38,59,217-240,242
+fluss-rust/crates/fluss-lake/src/paimon.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1078-1101,1114-1117,1459-1484
+fluss-client/src/test/java/org/apache/fluss/client/tiering/TieringSplitTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 40-42,51
+fluss-lake/fluss-lake-lance/src/test/java/org/apache/fluss/lake/lance/tiering/LanceTieringTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 72,78,99-130
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexReplicationRetryState.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-98
+fluss-server/src/main/java/org/apache/fluss/server/DynamicServerConfig.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,32,56-58,95-97,271-272,280-298
+fluss-rust/bindings/python/test/test_sasl_auth.py
+  s_a3723a3d811ae2::t_09ab2956582e45 98-131
+fluss-server/src/main/java/org/apache/fluss/server/kv/KvTablet.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,53,61,85,196-198,258-259,295,297,330-331,333,389-390,416,418,460-461,514-515,545-546,585-611,644-650,654-672,677-723,768-769,785-786,792,794-815,836,1107-1116,1142-1148,1314-1323,1477-1478,1483,1487,1494-1499,1771-1780,1830-1833
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/UpsertWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 42-95,98-101
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/LogScannerImpl.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38,84-85,96-97,110-111,122-123
+fluss-rust/crates/fluss/src/row/column.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 30,70-72,74,180-181
+website/docs/apis/cpp/data-types.md
+  s_a3723a3d811ae2::t_09ab2956582e45 19,114-117,312-328,344
+fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/RemoteCompletedFetchTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 121-154,219,505
+fluss-common/src/main/java/org/apache/fluss/record/KvRecord.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,29,44-45,47,58-67
+fluss-server/src/main/java/org/apache/fluss/server/replica/fetcher/ReplicaFetcherThread.java
+  s_a3723a3d811ae2::t_09ab2956582e45 350,352-353
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/metrics/TieringMetrics.java
+  s_a3723a3d811ae2::t_09ab2956582e45 56,59,61,71-73
+fluss-server/src/test/java/org/apache/fluss/server/kv/snapshot/KvSnapshotConcurrencyTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 263-270,279-280
+fluss-spark/fluss-spark-common/src/main/scala/org/apache/fluss/spark/procedure/GetClusterConfigsProcedure.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 20-22,25,37-40,78,81,89-134,149,162-166,170-204
+fluss-rust/crates/fluss/src/config.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 61-62,224,236-237,241-270,414-428,485-492,515-551,553-554,556-565,607-663,899-1092
+fluss-common/src/test/java/org/apache/fluss/metadata/SchemaSequenceGroupTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-122
+fluss-server/src/test/java/org/apache/fluss/server/replica/delay/DelayedWriteTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,23,25-26,33,36-37,40,44-45,50-51,54,60-101
+website/docs/apis/cpp/example/union-read.md
+  s_a3723a3d811ae2::t_09ab2956582e45 2,4,6-9,11,13-15,17-21,23-34,38-39,41,43-45,48-60,62-70
+fluss-trino/src/test/java/org/apache/fluss/trino/FlussMetadataAccessTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-21,30-34,41-44,55,57,253,262,266-267,269-274,282,287-367,379,396,409,435,449,451,454
+fluss-server/src/main/java/org/apache/fluss/server/replica/delay/DelayedFetchLog.java
+  s_a3723a3d811ae2::t_09ab2956582e45 129,131-152
+fluss-server/src/test/java/org/apache/fluss/server/kv/deletionvectors/DeletionVectorTableITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-309
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergCommittableSerializerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 49-62,78-80,87
+fluss-rust/bindings/elixir/lib/fluss.ex
+  s_a3723a3d811ae2::t_09ab2956582e45 42,44,51,53-58
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/FlussSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,37-38,73,92,109-111
+website/docs/table-design/data-types.md
+  s_a3723a3d811ae2::t_09ab2956582e45 3
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/AutoPartitionManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 492-535
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/IcebergVersionAdapters.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-61
+fluss-client/src/test/java/org/apache/fluss/client/metadata/MetadataUpdaterITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,34-36,45,50-53,55,88-150,244-245,351-404
+fluss-client/src/test/java/org/apache/fluss/client/write/RecordAccumulatorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 48,59,70,774-942,1003,1108-1109,1487,1510,1664-1665
+fluss-rust/bindings/python/LICENSE-bin
+  s_a3723a3d811ae2::t_09ab2956582e45 257,319,322-323,347,351-352,2050-2062
+fluss-server/src/main/java/org/apache/fluss/server/kv/deletionvectors/PendingDeletes.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-168
+website/docs/apis/python/example/partitioned-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 56-57,60,62-69,74-77,80-89,92-94
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/lookup/FlinkAsyncLookupFunction.java
+  s_a3723a3d811ae2::t_09ab2956582e45 35,111-126,205-209
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/UpsertWriterImpl.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25-26,29,39,63-66,76,95-100,103-106,137-145,185,187-206,223-262,265,271-284
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/IndexesSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-350
+fluss-rpc/src/test/java/org/apache/fluss/rpc/TestingTabletGatewayService.java
+  s_a3723a3d811ae2::t_09ab2956582e45 44-45,92-93,145-149,348-351
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/TableScan.java
+  s_a3723a3d811ae2::t_09ab2956582e45 40,51-52,179-183,209-210
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/ChangelogFlinkTableSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 64,78-79,143-144,158-159,171-172,251-258,294-295
+fluss-server/src/main/java/org/apache/fluss/server/log/FetchIsolation.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27-28
+fluss-rust/bindings/python/src/config.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 288-290,646-655
+fluss-rust/crates/fluss/src/client/connection.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 20,38,52,54-57,59,88-98,105-106,109-110,113-118,131,137,157-158
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 566-572,1344-1345,1347-1370,1372,1374-1387,1499,1502,1505-1511,1517-1522,1524-1525,1527,2375-2388,3768-3771,3775-3779,3782-3788,3790-3793,3795-3809,3813-3819
+fluss-common/src/main/java/org/apache/fluss/utils/VarLengthUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 163-186,225-234,298-310,312
+fluss-common/src/main/java/org/apache/fluss/exception/DeletionVectorsTooLargeException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-32
+fluss-rust/crates/fluss/src/row/binary_map.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 437-439
+fluss-server/src/test/java/org/apache/fluss/server/replica/RocksDBManagedMemoryITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-268
+fluss-rust/crates/fluss/src/rpc/error.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 20,38,47-49,65-73
+fluss-common/src/main/java/org/apache/fluss/lake/committer/LakeCommitter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,49-52,65-68,75-81,89,101-115,118,126-130,134-138,144-146,152-160
+fluss-lake/fluss-lake-iceberg-1.12/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/BaseTaskWriterAdapter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-65
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/TieringSourceReaderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,44,47,54,59-103,123-125,133-138,172-173,217-218
+fluss-rust/bindings/cpp/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 1-589
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvTabletKeyExcludedTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 318,324-325
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/IndexSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-521
+fluss-client/src/test/java/org/apache/fluss/client/admin/ConsumerGroupFailoverITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 54,436-437
+fluss-rust/crates/fluss-test-cluster/Cargo.toml
+  s_a3723a3d811ae2::t_09ab2956582e45 37
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/flink/FlinkCatalogLakeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 128-133
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/RowPosPartitionManifest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-150
+website/docs/apis/python/example/index.md
+  s_a3723a3d811ae2::t_09ab2956582e45 6-8,17-20,30-44,48-51
+fluss-spark/fluss-spark-ut/src/test/scala/org/apache/fluss/spark/SparkPrimaryKeyTableReadTest.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 21,24,145-186
+.github/workflows/stage.sh
+  s_a3723a3d811ae2::t_09ab2956582e45 92-93
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/RowPosPartitionManifestTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-112
+fluss-common/src/main/java/org/apache/fluss/lake/source/RecordReader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,38,47-55
+fluss-server/src/test/java/org/apache/fluss/server/metadata/TabletServerMetadataCacheTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27,41,73,1180-1284
+fluss-server/src/test/java/org/apache/fluss/server/replica/ReplicaManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 77,2625
+fluss-rust/crates/fluss-lake/src/boundary.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 22,36-37,393-397,404,406-455,543-587
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/StagedBucketDeltaJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-105
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexWindowBuilder.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-264
+fluss-rust/crates/fluss/src/row/binary_array.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 69,91,828-829
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/PositionIndexRetentionManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-238
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexReplicationEncoder.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-149
+website/docs/table-design/secondary-indexes.md
+  s_a3723a3d811ae2::t_09ab2956582e45 2-3,6-31,34-65,69-71,73,75-77,79-82,84,86-89,91-95,97-102
+fluss-gateway/src/protocol/rest/codec/decoder.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 266-268,796,1536
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/bulkload/BulkLoadManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 139-142
+fluss-client/src/test/java/org/apache/fluss/client/table/scanner/batch/KvBatchScannerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 637,804,812-817
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergWriteResultSerializerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21-22,25,103-123,130-140,147,150,160,180-183,185-188,191-203
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/lookup/LookupNormalizerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22-28,30-35,37,46,52-53,56,59-61,63,173-366
+fluss-spark/fluss-spark-4.2/src/test/scala/org/apache/fluss/spark/Spark4SqlExtensionTest.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 45-54,74,123,128
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/RowPosCheckpointManifestJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-108
+fluss-server/src/test/java/org/apache/fluss/server/kv/deletionvectors/DeletionVectorManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-440
+fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/VariantProjectionCompatibilityTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 70,252-253
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/TableManagerITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 37,39-40,68-69,94,1109-1146,1164-1206,1226-1229
+website/community/how-to-contribute/contribute-docs.md
+  s_a3723a3d811ae2::t_09ab2956582e45 47,67-69
+fluss-rust/bindings/cpp/test/test_log_table.cpp
+  s_a3723a3d811ae2::t_09ab2956582e45 27,631-635,637-640,2009-2056
+fluss-test-coverage/pom.xml
+  s_a3723a3d811ae2::t_09ab2956582e45 543-545,565-566,611
+fluss-client/src/test/java/org/apache/fluss/client/metadata/TestingMetadataUpdater.java
+  s_a3723a3d811ae2::t_09ab2956582e45 35-36,42,44,61-66,170-185
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/MultiTableWriterImpl.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,89,92,96-97,99-100,103,110-119
+fluss-server/src/test/java/org/apache/fluss/server/replica/historical/HistoricalPartitionManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 58,71,942-946,1236
+fluss-client/src/main/java/org/apache/fluss/client/write/Sender.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33,47-48,63,65,86-93,132-134,140-147,156-157,171,247-256,263-267,276-278,290-326,360,389,403,417,497-499,560-561,720,723-724,764,767-768,788-795,809-810,845,849-852,877,879-885,887,890,922-925,937-940,946-961,989-1052,1086-1088,1265-1349,1380-1401
+fluss-client/src/test/java/org/apache/fluss/client/table/writer/MultiTableWriterITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38-39,51-52,58,63,123-207,288-421,1169-1188
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergLakeCommitterDvTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-434
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/VersionedRowMerger.java
+  s_a3723a3d811ae2::t_09ab2956582e45 76-80
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexSourceReaderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-159
+fluss-client/src/test/java/org/apache/fluss/client/metadata/MetadataUpdaterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,28,30,32,40-41,47,57,440-541
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/DeletionVectorsMismatchException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-33
+fluss-rust/bindings/elixir/lib/fluss/argument_validation.ex
+  s_a3723a3d811ae2::t_09ab2956582e45 50-58
+fluss-common/src/main/java/org/apache/fluss/exception/StaleSnapshotException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-31
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/split/TieringSplitSerializer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 96,152,170-171,175,187-188
+fluss-common/src/main/java/org/apache/fluss/exception/TableNoLongerTierableException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-49
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/FlussPositionIndexStoreCheckpointTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-402
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/lookup/FlinkLookupFunctionTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,33,53,58-97
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/catalog/ParsedTableNameTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-59
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/lookup/FlinkLookupFunction.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,110-125,178-182
+fluss-common/src/main/java/org/apache/fluss/config/TableConfig.java
+  s_a3723a3d811ae2::t_09ab2956582e45 65-70,195-197
+fluss-rust/crates/fluss/src/proto/fluss.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 366-367,399-415,736-737,740-743,766-767,1144-1146,1456-1485,1765,1768-1773,1815-1839,2328-2333,2726-2732
+fluss-rust/bindings/elixir/test/integration/log_table_test.exs
+  s_a3723a3d811ae2::t_09ab2956582e45 330-331,333-334,340-476,562-588,756-757,760-764,766-767,769-771
+fluss-server/src/main/java/org/apache/fluss/server/log/LogAppendInfo.java
+  s_a3723a3d811ae2::t_09ab2956582e45 84-94
+fluss-client/src/test/java/org/apache/fluss/client/lookup/LookupClientTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 80,83-86
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/enumerator/FlinkSourceEnumeratorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,36,65-66,84,100,128-250,537,1404,1465,1542,1580,1695,1968
+fluss-rust/crates/fluss/src/client/table/mod.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 87-114,122,203
+fluss-rust/crates/fluss/src/record/arrow_file.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-212
+fluss-trino/src/main/java/org/apache/fluss/trino/FlussDomainPredicateConverter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-97
+fluss-client/src/main/java/org/apache/fluss/client/tiering/FlussTableLakeSnapshotCommitter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 180,194,231,244,261-262,275,287,355,368,386-388
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/utils/IcebergCatalogUtilsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-173
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/utils/IcebergCatalogUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,25,36-44,48-67
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/DeletionVectorSplitHandlerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-228
+fluss-server/src/test/java/org/apache/fluss/server/DynamicConfigChangeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,613-638,799-845,897-963
+fluss-lake/fluss-lake-iceberg-common/src/test/resources/golden/iceberg-write-result/v3.json
+  s_a3723a3d811ae2::t_09ab2956582e45 1
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/lookup/LookupNormalizer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22-26,41-43,49,78-80,86-87,93,106-107,181-227,233,253-273,278-287,291-295,299-303,305-322,324-387,390,408-409,412,438
+fluss-common/src/main/java/org/apache/fluss/lake/writer/WriterMemoryPool.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-120
+fluss-server/src/main/java/org/apache/fluss/server/kv/snapshot/CompletedSnapshotHandleStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21-22,35-37,53-54,57,71-72
+fluss-server/src/main/java/org/apache/fluss/server/replica/KvReplicaWatermarks.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-270
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexReplicationCoordinator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-234
+website/docs/apis/cpp/example/partitioned-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 60-63,67-69,72,75-90,94-96,169
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/DefaultRowMerger.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31-34,41,44-50,54,59-66,74-78,93-100,103-110,113,127,138-140
+fluss-server/src/test/java/org/apache/fluss/server/replica/fetcher/TestingLeaderEndpoint.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,116-121,220-222
+fluss-lake/fluss-lake-iceberg-common/src/test/resources/golden/iceberg-committable/v2-iceberg-1.12.json
+  s_a3723a3d811ae2::t_09ab2956582e45 1
+website/docs/apis/cpp/example/configuration.md
+  s_a3723a3d811ae2::t_09ab2956582e45 28-43
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/reader/FlinkSourceReaderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 62,1306
+fluss-server/src/main/java/org/apache/fluss/server/replica/Replica.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,67-70,78-79,190-193,215,266-267,276,288-289,313-321,332-337,394-486,632,634-638,648-663,674,684,744,754,802-819,823-825,831-832,843,873,891-892,894-950,952-959,983,996,1003,1026,1033-1056,1058-1066,1071-1072,1117,1119,1121,1127-1150,1153-1154,1157-1161,1202,1207,1229,1329,1353-1354,1452-1453,1560-1562,1587-1621,1859-1865,1887-1891,1893-1909,2079-2102,2359-2366,2373-2378,2383,2385,2387-2389,2408-2409,2418-2425,2936,2944
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/IndexFlinkTableSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-262
+fluss-client/src/main/java/org/apache/fluss/client/write/DynamicPartitionCreator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 69-75,80,91,121,124
+fluss-server/src/test/java/org/apache/fluss/server/replica/fetcher/ReplicaFetcherThreadTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,55,189,192,290-312,632-651,691-721,734,750-757,759,765,772-777,815-818,947-953
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergWriteResultSerializer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 43-45,55-56,74-78,84-85
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/TieringITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,40-42,55,85-125,215-221
+fluss-client/src/test/java/org/apache/fluss/client/lookup/LookupSenderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 56-57,80,800-809,819,821,827-828,835-836,840-923,1698-1703,1751-1785
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/Iceberg110Adapter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-24
+fluss-rust/crates/fluss/Cargo.toml
+  s_a3723a3d811ae2::t_09ab2956582e45 49-50,84-85
+tools/releasing/generate_rust_license.py
+  s_a3723a3d811ae2::t_09ab2956582e45 27,62-63,68-90
+website/community/dev/ide-setup.md
+  s_a3723a3d811ae2::t_09ab2956582e45 230,232-234
+fluss-common/src/test/java/org/apache/fluss/fs/TestFileSystem.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25-26,29-30,55-63,97-152,156-159,165,177-179
+fluss-trino/src/test/java/org/apache/fluss/trino/TestingKvScanControl.java
+  s_a3723a3d811ae2::t_09ab2956582e45 80-82
+website/docs/table-design/merge-engines/default.md
+  s_a3723a3d811ae2::t_09ab2956582e45 82-89
+fluss-server/src/test/java/org/apache/fluss/server/kv/snapshot/KvTabletSnapshotTargetTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 102-106,466-470,724,728-729,732
+fluss-client/src/main/java/org/apache/fluss/client/write/IdempotenceBucketEntry.java
+  s_a3723a3d811ae2::t_09ab2956582e45 93-103,133-141
+fluss-server/src/main/java/org/apache/fluss/server/replica/delay/DelayedWrite.java
+  s_a3723a3d811ae2::t_09ab2956582e45 126-128
+fluss-server/src/main/java/org/apache/fluss/server/entity/PutIndexDataForBucket.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-82
+fluss-client/src/main/java/org/apache/fluss/client/tiering/TieringSnapshotSplit.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,44,61-62,74-75,83-84,124-125,141-142
+fluss-trino/src/main/java/org/apache/fluss/trino/FlussSplitPlanner.java
+  s_a3723a3d811ae2::t_09ab2956582e45 49
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/utils/FlinkConnectorOptionsUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 28,33-34,70-112
+fluss-client/src/test/java/org/apache/fluss/client/lookup/SecondaryIndexLookuperTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-247
+fluss-rpc/src/test/java/org/apache/fluss/rpc/netty/client/ServerConnectionTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 29-32,40-41,49-50,53,76,81,89,101-105,131,143-176,510-589,620-640,702-764,888-975,1023-1036
+fluss-flink/fluss-flink-2.3/src/test/java/org/apache/fluss/flink/catalog/Flink23CatalogITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,32,34,38-41,50-60
+.github/workflows/rust-build-and-test.yml
+  s_a3723a3d811ae2::t_09ab2956582e45 51-54,78,105,137
+fluss-server/src/main/java/org/apache/fluss/server/zk/data/ZkData.java
+  s_a3723a3d811ae2::t_09ab2956582e45 787-791,795
+website/docs/apis/rust/error-handling.md
+  s_a3723a3d811ae2::t_09ab2956582e45 89,92,118-122,227
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/catalog/ParsedTableName.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-101
+fluss-spark/fluss-spark-ut/src/test/scala/org/apache/fluss/spark/tiering/SerializedTaskResultTest.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 53-55,68,79-81,87
+fluss-server/src/main/java/org/apache/fluss/server/kv/snapshot/CompletedKvSnapshotCommitter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32-33,36,40-41
+fluss-flink/fluss-flink-2.2/src/test/java/org/apache/fluss/flink/catalog/Flink22CatalogITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,32,34,38-41,50-60
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/TypedUpsertWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,42-50
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/RowPosDeltaManifestJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 10,19,21,23-28,30-31,33-34,38-48,52-58
+fluss-rust/README.md
+  s_a3723a3d811ae2::t_09ab2956582e45 287,290
+fluss-client/src/main/java/org/apache/fluss/client/tiering/TieringLogSplit.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,38,73-74,86-87,95-96,136-137,152-153
+website/docs/apis/cpp/installation.md
+  s_a3723a3d811ae2::t_09ab2956582e45 8-11,25,75,77-78,84-88
+fluss-rust/crates/fluss/src/record/log_record_batch.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 28,34,130-143,285-288,311-314,323-328,345,383,390,397,404,409-411,439,459-535,579-584,586,588,594,602,633-639,722,780-781,783-803,805-809,811,814-823,825-837,839,861-863,896-899,901,913,977-988,990-1022,1024-1068,1106-1124,1148-1158
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/IndexCheckpointStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-178
+fluss-server/src/main/java/org/apache/fluss/server/metadata/ServerMetadataSnapshot.java
+  s_a3723a3d811ae2::t_09ab2956582e45 74,126-139,231-232
+fluss-client/src/test/java/org/apache/fluss/client/metadata/UnionReadBoundaryPlannerITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 291-298
+fluss-client/src/main/java/org/apache/fluss/client/lookup/Lookup.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27-28,67-68,70-74,80-83
+fluss-server/src/main/resources/META-INF/NOTICE
+  s_a3723a3d811ae2::t_09ab2956582e45 12
+fluss-client/src/main/java/org/apache/fluss/client/table/writer/MultiTableWriteRecord.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24-26,38-39,46-50,75,78-82,87-88,100-114,126,138,158-163,173-174
+.github/workflows/gateway-ci.yml
+  s_a3723a3d811ae2::t_09ab2956582e45 66-69,91,128,170
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogTabletTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 168-170,174,176-183,186-187
+fluss-common/src/main/java/org/apache/fluss/utils/PartitionUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,36,48,107-139
+fluss-trino/README.md
+  s_a3723a3d811ae2::t_09ab2956582e45 51-58
+fluss-common/src/main/java/org/apache/fluss/record/KvRecordBatchBuilder.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,44,63,71-72,90,95-105,107-112,116-117,120-121,126,133-151,161-162,169,254
+fluss-spark/fluss-spark-common/src/main/scala/org/apache/fluss/spark/tiering/SparkTieringJobRunner.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 27,274,371-380
+fluss-common/src/main/java/org/apache/fluss/utils/SchemaUtil.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23-25,30,37-82
+fluss-client/src/main/resources/META-INF/NOTICE
+  s_a3723a3d811ae2::t_09ab2956582e45 10
+fluss-client/src/main/java/org/apache/fluss/client/write/IdempotenceBucketMap.java
+  s_a3723a3d811ae2::t_09ab2956582e45 60-67
+fluss-rust/crates/fluss/src/client/consumer_offsets.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 376,386,399,409-410,436,440,443,446,452,455,461,479,495
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/IcebergLakeStoragePlugin.java
+  s_a3723a3d811ae2::t_09ab2956582e45 36
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogTabletOverlapTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 62-63
+fluss-common/src/test/java/org/apache/fluss/utils/concurrent/ShutdownableThreadTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 46-84
+fluss-client/src/test/java/org/apache/fluss/client/tiering/FlussTableLakeSnapshotCommitterITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 115,145,172,200-202
+fluss-rust/crates/fluss/src/rpc/message/header.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 25,63-72,77-79,81-87,89-153
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/utils/FlinkConversionsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,54,58,315-357,363-364,389-392,435-550,621-627,753,767-770,790-837
+fluss-server/src/test/java/org/apache/fluss/server/zk/data/lake/LakeIndexRegistrationJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-81
+fluss-server/src/test/java/org/apache/fluss/server/replica/fetcher/ReplicaFetcherITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38,302-304,380-382
+website/docs/table-design/merge-engines/aggregation.md
+  s_a3723a3d811ae2::t_09ab2956582e45 210,237,1440-1546
+fluss-lake/fluss-lake-iceberg-common/src/test/resources/golden/iceberg-split/v2-iceberg-1.12.json
+  s_a3723a3d811ae2::t_09ab2956582e45 1
+fluss-client/src/test/java/org/apache/fluss/client/lookup/PrimaryKeyLookuperTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 156-163
+website/docs/apis/rust/example/consumer-groups.md
+  s_a3723a3d811ae2::t_09ab2956582e45 2,4,6-9,11,13-15,17-18,21,23-28,31,33,35-36,39-42,44-45,47,50-52,54,56-59,62,64-67,69-77,79,82-83,85,87,89-91,94-95,97-110,113-116,118,120-121,124-132,135-137,139,141,144,146-152,156-159
+fluss-client/src/test/java/org/apache/fluss/client/tiering/TableBucketWriteResultTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-77
+fluss-rust/crates/fluss/src/row/lookup_row.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 124-126
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/FlussSinkBuilderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 216-217,249-250
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexBatch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-74
+fluss-rust/bindings/elixir/lib/fluss/scan_records.ex
+  s_a3723a3d811ae2::t_09ab2956582e45 1-50
+fluss-server/src/test/java/org/apache/fluss/server/kv/rowmerger/aggregate/FieldAggregatorParameterizedTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,35-38,208-261,1015-1077,1091-1098
+fluss-client/src/test/java/org/apache/fluss/client/write/SenderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 83,95-97,175-177,180,210-215,359,468-533,908-909,1361-1366,1368-1451,1453-1457,1462-1465,1467-1470,1475-1476,1480,1484,1493,1509-1510,1514,1516,1519,1521,1526-1527,1531,1535,1542-1543,1556,1560,1563,1568-1573,1578-1581,1583-1588,1590-1592,2589,2622-2731,2802-2803,2807-2811,2816-2817
+helm/templates/configmap-jaas-template.yaml
+  s_a3723a3d811ae2::t_09ab2956582e45 19,27
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldMergeMapAgg.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,36,38,84-133,152,161
+tools/maven/suppressions.xml
+  s_a3723a3d811ae2::t_09ab2956582e45 34-35
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/batch/LimitBatchScanner.java
+  s_a3723a3d811ae2::t_09ab2956582e45 122-128
+fluss-common/src/main/java/org/apache/fluss/lake/source/SupportsDataFileChangeDetection.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-56
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexWorkerScheduler.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-335
+fluss-common/src/main/java/org/apache/fluss/utils/concurrent/ShutdownableThread.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23-24,88-121
+fluss-common/src/main/java/org/apache/fluss/lake/writer/LakeWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,26,45-64,69-70
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/enumerator/FlinkSourceEnumeratorLakeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 40-41,169,265-268
+website/docs/engine-spark/procedures.md
+  s_a3723a3d811ae2::t_09ab2956582e45 74-78,91-93
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/IcebergVersionAdaptersTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-35
+fluss-rust/crates/fluss/src/row/variant/binary.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-29,32-39,41-47,49-51,53,56-57,60-69,71-111,113-127,129-154,156-158,160-161,164-166,168-170,172-174,176-194,197-202,206-219,221,224-244,246,249-252,254-281,283-291,294-305,307-312,314,316-334,336,339-378
+website/docs/apis/rust/example/partitioned-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 6-17,84-88,92-98,102,105-111,141,227
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/TieringSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,26,49-50,54,57,79-86,138-141,148-149,167-168,186-193,195
+fluss-client/src/main/java/org/apache/fluss/client/admin/Admin.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,39,48,80,583-589,685-707
+fluss-client/src/test/java/org/apache/fluss/client/write/WriterClientTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,23,26,28,31-34,44-46,50,52-53,55-56,58,65,69-232,297-380,393-448
+fluss-server/src/main/java/org/apache/fluss/server/zk/data/RecoverySnapshotJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,33,41-42,44,47-50,55-62,64-67
+fluss-server/src/test/java/org/apache/fluss/server/zk/data/RecoverySnapshotJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,38-41,48,59
+fluss-rust/crates/fluss/src/client/consumer_offsets/tests.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 378,394,398,400-403,406-408,525,531-532
+fluss-server/src/main/java/org/apache/fluss/server/kv/deletionvectors/PendingDeletesStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-187
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/BinlogFlinkTableSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 46,60,107,121,132,192-193,227
+fluss-client/src/main/java/org/apache/fluss/client/tiering/TieringWriterInitContext.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22,42-45,47-50,59-62,70-72,129-144
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/IndexLayout.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-117
+fluss-rust/scripts/release.sh
+  s_a3723a3d811ae2::t_09ab2956582e45 90
+fluss-flink/fluss-flink-2.2/src/test/java/org/apache/fluss/flink/source/Flink22DeltaJoinITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,157-165
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvTabletMergeModeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23-25,36,40-43,46,48-49,53,56,63,71-73,76,90-92,114-116,130-143,149-162,165,169,177,188,205,211,214,226-240,612-1058,1068-1069,1071,1083-1086
+website/docs/apis/rust/data-types.md
+  s_a3723a3d811ae2::t_09ab2956582e45 24,65-75
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/remote/RemoteDirDynamicLoader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33,49-52,57,68-93,97,108-109,149-160,170
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexSendBuffer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-320
+fluss-server/src/main/java/org/apache/fluss/server/log/FetchParams.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,77,84-85,89-92,216,224
+fluss-server/src/main/java/org/apache/fluss/server/zk/ZooKeeperClient.java
+  s_a3723a3d811ae2::t_09ab2956582e45 64,891-896,1631,1633,1661-1663,1792-1812,1814,1817,1825,1829,1832-1834,1840,1844-1846,1849,1875,1879-1880,1950,1953-1956,1959,1962,1964,1967-1971,1973-1974,2135-2139,2199-2210
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/RowPosPartitionManifestJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-138
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/RowPosDeltaManifest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-144
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/FlinkSource.java
+  s_a3723a3d811ae2::t_09ab2956582e45 42,65,74,100,121,148-152,186,220,270
+fluss-rust/crates/fluss/src/client/table/read_context_resolver.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 25-26,108-116,141,143-144,146,224-235,300-302,316-329,331-341
+fluss-server/src/test/java/org/apache/fluss/server/metadata/CoordinatorMetadataProviderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,24,26,29,33,49-86
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 40,67,75,89-145,440,451,478,498,528,540-542,585-587,623,643,695,706,1051,1056,1062
+fluss-server/src/test/java/org/apache/fluss/server/log/LogTabletTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 125-139
+fluss-rpc/src/main/java/org/apache/fluss/rpc/protocol/Errors.java
+  s_a3723a3d811ae2::t_09ab2956582e45 39-40,56,99,353-367
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/writer/TaskWriterFactoryTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 48,94-113
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexSender.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-500
+fluss-rust/bindings/python/fluss/__init__.pyi
+  s_a3723a3d811ae2::t_09ab2956582e45 328-331
+fluss-common/src/test/java/org/apache/fluss/lake/writer/WriterMemoryPoolTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-140
+fluss-server/src/test/java/org/apache/fluss/server/utils/ServerRpcMessageUtilsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 624-656,658-660,663-664,666-668,670-680
+fluss-client/src/main/java/org/apache/fluss/client/write/WriteRecord.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,41,45,65,76,79,82-112,114-115,118-119,122-126,129,133-136,139,144,147,156-177,179,181-182,188,192-194,215-217,239-241,262-264,273,292-293,303-305,310,316-338,379-387
+website/docs/apis/index.md
+  s_a3723a3d811ae2::t_09ab2956582e45 3,6,8-10,12-17,19,21,23-34,46-47,49-52
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/remote/RemoteDirDynamicLoaderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 43,48,55-65,69-71,77-78,96,113,133,146,155-164,171-222
+fluss-server/src/main/java/org/apache/fluss/server/replica/ReplicaTableInfoLoader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-155
+fluss-flink/fluss-flink-2.3/src/test/java/org/apache/fluss/flink/source/Flink23DeltaJoinITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,23-26,31,33,45,49,175-200,1106-1237
+fluss-server/src/test/java/org/apache/fluss/server/kv/rocksdb/RocksDBResourceContainerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,30-31,72-149,195,217,221-222,521,530-534,536,542,545,554,556
+website/docs/apis/cpp/error-handling.md
+  s_a3723a3d811ae2::t_09ab2956582e45 42-61,116,123-124,127-131,134,147,167-171,173
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/BulkLoadBucketCommitTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 764-765
+fluss-server/src/main/java/org/apache/fluss/server/kv/rocksdb/RocksDBMemoryManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-228
+fluss-rust/crates/fluss/src/rpc/transport.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 19,22,26-29,34,45,58,65,72,78-103,105-116,118-126
+fluss-lake/fluss-lake-hudi/src/test/java/org/apache/fluss/lake/hudi/tiering/HudiTieringTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 73,148-164
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergCommittableJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 54,67,84-88,108-109
+helm/tests/pod_metadata_and_pdb_test.yaml
+  s_a3723a3d811ae2::t_09ab2956582e45 25,27-29,32,34-36,52,54,57-58,65-66,80,82,84-85
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/sink/writer/FlinkSinkWriterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23-25,29,31,33,36,40-41,52,60,66,68,70,73,179-356
+fluss-rust/crates/fluss/src/record/arrow.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 41,50,623-636,652,662-687,690-699,701,709,992-1006,1008-1010,1012-1015,1109-1115,1117-1120,1125-1126,1137,1144-1149,1272-1275,1281-1337,1357-1358,1383-1408,1448,1485-1488,1541-1542,1584-1641,1644,1646,1649-1659,1661-1667,2581-2688,2750-2760,2784-2804,3080-3174,3234-3398
+fluss-rust/crates/fluss/src/client/table/lookup.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 637-668
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/VariantProjectionPushDownTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,178
+fluss-server/src/test/java/org/apache/fluss/server/kv/prewrite/KvPreWriteBufferTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 373-374,379
+fluss-rust/crates/fluss/src/row/compacted/compacted_row.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 182-185,215-231
+fluss-server/src/test/java/org/apache/fluss/server/replica/ReplicaTestBase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27-28,69-70,73,83,149-152,384-388,397,503-575,706,708,716,728-729,969-980
+fluss-rust/crates/fluss/tests/integration/sasl_auth.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 138-228
+fluss-server/src/test/java/org/apache/fluss/server/kv/snapshot/ZooKeeperCompletedSnapshotStoreTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,49,164,167,171-177,182,186,236-458,460-464,477-480
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/reader/FlinkSourceSplitReader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 52,141,183
+fluss-server/src/main/java/org/apache/fluss/server/tablet/TabletService.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,63-64,93-94,105,109,126,191,200,207,363-373,424-432,434-438,440-441,443-457,1016-1032
+fluss-common/src/main/java/org/apache/fluss/lake/writer/WriterInitContext.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,117-147
+fluss-server/src/main/java/org/apache/fluss/server/entity/CommitKvSnapshotData.java
+  s_a3723a3d811ae2::t_09ab2956582e45 39-40,45-47,54-55
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldLastNonNullValueAgg.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,44-63
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/AggregateRowMerger.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,73,132-170,180-182,222-245,325,387-397
+website/docs/apis/rust/example/primary-key-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 31,74-76,89,91-127,130-131,134-135,176,204-238
+fluss-rust/crates/fluss-test-cluster/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 190-191,196,225,353
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/Scan.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,112-113
+fluss-rpc/src/test/java/org/apache/fluss/rpc/protocol/ErrorsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-27,38-48,55-70
+fluss-spark/fluss-spark-ut/src/test/scala/org/apache/fluss/spark/tiering/TieringTaskTest.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 33,205
+fluss-rust/bindings/elixir/native/fluss_nif/src/row_convert.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 72,433,558
+fluss-rust/bindings/python/test/test_config.py
+  s_a3723a3d811ae2::t_09ab2956582e45 124-150
+fluss-client/src/test/java/org/apache/fluss/client/table/FlussTypedClientITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33,68-112
+fluss-server/src/main/java/org/apache/fluss/server/zk/ZkLakeTableOperations.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-73
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/TestingDeletionVectorsAdmin.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-71
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvTabletSequenceGroupTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-353
+fluss-rust/bindings/elixir/test/support/integration_case.ex
+  s_a3723a3d811ae2::t_09ab2956582e45 29,44-78
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexReplicator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-883
+fluss-server/src/test/java/org/apache/fluss/server/kv/snapshot/TestCompletedSnapshotHandleStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21-22,46-47,59,62,64-66,71-73
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/functions/FieldCollectAgg.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32-38,121-177
+fluss-rust/crates/fluss/src/rpc/mod.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 30-31
+helm/templates/_helpers.tpl
+  s_a3723a3d811ae2::t_09ab2956582e45 39-50,116-172
+fluss-spark/fluss-spark-common/src/main/scala/org/apache/fluss/spark/utils/LogChangesIterator.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 37,66,80-83,85-89,92
+fluss-server/src/main/java/org/apache/fluss/server/kv/KvManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 38,54-55,103-104,152-153,182-185,200,212-224,226,235-237,269,276-284,535,627,629,724,739,749,783-787,816,818,829-840,873-886
+fluss-rust/crates/fluss/tests/integration/tls.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 1-78,80-98,102-164
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/PositionIndexStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-466
+website/docs/maintenance/observability/monitor-metrics.md
+  s_a3723a3d811ae2::t_09ab2956582e45 1229,1246,1251,1256,1261,1266,1271,1304,1309,1314-1371
+fluss-server/src/test/java/org/apache/fluss/server/replica/HighWatermarkPersistenceTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21-23,25-26,28-30,32,34,38,40-43,48,50,54,59-168,185,303-306,308-312
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/TieringWriterInitContextTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 100-103
+fluss-rust/crates/fluss-lake/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 321-322,328,374,563
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/CoordinatorContext.java
+  s_a3723a3d811ae2::t_09ab2956582e45 92-93,104,435-440,450-455,530-532,602-610,876-887,891-896,949,960
+fluss-common/src/main/java/org/apache/fluss/record/KvRecordBatch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,65-66,102-108
+fluss-rust/crates/fluss/src/row/binary/binary_writer.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 145,190,244
+fluss-server/src/test/java/org/apache/fluss/server/metadata/SecondaryIndexDiscoveryITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-194
+website/docs/engine-flink/ddl.md
+  s_a3723a3d811ae2::t_09ab2956582e45 78-81,314,316,319,321-322,349-355,361,363,369-372
+fluss-common/src/main/java/org/apache/fluss/metrics/MetricNames.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23-39
+fluss-server/src/main/java/org/apache/fluss/server/metadata/ZkBasedMetadataProvider.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,25,30,36,38,41,64-97,99,109-131
+fluss-client/src/test/java/org/apache/fluss/client/write/SenderWriterIdRecoveryTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-620
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/MetadataManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,35,123-148
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/utils/FlinkConversions.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,66,71,95,142-143,152,201-224,227-230,252,256-271,430-434,818-830,868,873
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/writer/PositionIndexBuffer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-336
+fluss-client/src/main/java/org/apache/fluss/client/utils/ClientRpcMessageUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,84,124,167,367-371,381-402
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/DeletionVectorLogFilterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-83
+fluss-client/src/main/java/org/apache/fluss/client/tiering/TieringCommitter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,28,32-36,38,42,50,57-59,107-109,116-120,123,125-136,146,155-184,199-201,209,237-239,251-486
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/catalog/FlinkTableFactoryTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 29,34,50,64,91-178,689-722,825-861,1023-1065,1205-1206,1208-1212,1225
+fluss-rust/crates/fluss/src/client/write/batch.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 29,96,120
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/RowPosPartitionManifestJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-93
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergPartitionSpecValidatorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 61,76,95-96,118-119,140-141,192
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/FirstRowRowMerger.java
+  s_a3723a3d811ae2::t_09ab2956582e45 55-59
+fluss-client/src/main/java/org/apache/fluss/client/metadata/KvSnapshots.java
+  s_a3723a3d811ae2::t_09ab2956582e45 47,89-90
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexBufferBudgetTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-56
+website/community/how-to-release/verifying-a-fluss-release.md
+  s_a3723a3d811ae2::t_09ab2956582e45 93,102,108-122
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/LakeTableHelper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 19,21-24,28-29,31,34-36,42,53,58-59,61,63-64,66,73,78-79,115-118,120-174,176-201,203-209,211-212,214,219,221-249,251-261,263-275,277-320,322-326,330-331,333-352,355-359,361-370,373-392,395-396,406-407
+fluss-rust/bindings/cpp/include/fluss.hpp
+  s_a3723a3d811ae2::t_09ab2956582e45 22,53,460,477,827,866-891,916-918,1187-1189,1209,1250-1251,1271,1690-1691,1711,1983-1986,2076-2140,2149-2150,2152,2155-2156,2205-2222,2229-2233,2239-2245,2248,2564,2630
+fluss-common/src/test/java/org/apache/fluss/record/DefaultKvRecordBatchTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-21,28-29,38,72,82-83,86,91-288
+fluss-gateway/LICENSE-bin
+  s_a3723a3d811ae2::t_09ab2956582e45 308,311-312,330
+website/docs/apis/rust/example/log-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 30,44,54-55,57-58,64,96-106,109-131,133-138,159,168-170,177-210,212-243,246-276,289-304,312
+website/docs/apis/cpp/example/primary-key-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 7,25,32,35,43,50,52,61-62,71-79,85-91,99-157,160-161,164-165,168,174,188-189,192,197,200,202,208,211-214
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/sink/serializer/RowDataSerializationSchema.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,91-92,125-135,138,224
+fluss-rpc/src/main/java/org/apache/fluss/rpc/protocol/ApiKeys.java
+  s_a3723a3d811ae2::t_09ab2956582e45 36-38,51-52,61-63,76-77,149-166
+fluss-rust/crates/fluss/src/client/metadata.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 81-83,85-91,95-98,101,845,847,860-865,874-883,1434,1437
+website/docs/table-design/virtual-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 4
+fluss-rust/crates/fluss/src/client/credentials.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 23,195-200,202-203,208-209,215-223,231,241-259,263-271,273-277,282-292,296,298-299,301-306,355,453-476
+fluss-client/src/test/java/org/apache/fluss/client/write/KvWriteBatchTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 212-213,236
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/StagedSstRewriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-80
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/FlussPositionIndexStoreTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-684
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 30,34,200,232-234,244-263,272-278,280-283,1498-1499,1631,1636-1637,1643,2556,2564,3602-3605,3715-3891
+fluss-rust/bindings/elixir/README.md
+  s_a3723a3d811ae2::t_09ab2956582e45 35,38-39
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/LakeTieringJobBuilder.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,38-40,58-59,83-96,116
+fluss-rust/bindings/elixir/native/fluss_nif/src/log_scanner.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 20,23,25,28,30-32,34,39-55,61-108,119-124,144,146-148,152,155,157,159-164,168-179,181-188,190-202,205-222,224,226-238,240-241,243-280,287,289-332,335-342,349-352
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/CoordinatorEventProcessor.java
+  s_a3723a3d811ae2::t_09ab2956582e45 44-45,159,207,232,273,355-357,1668,2982-2983,2998-3023,3059-3069,3156-3160,3179-3180,3187-3189,3191-3194,3235,3237,3239,3242-3243,3271-3291,3309-3321
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/catalog/FlinkCatalogTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,28-29,31-32,77-79,88-89,91-92,106-109,261-364
+fluss-rust/crates/fluss/src/client/table/log_fetch_buffer.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 747-751,783-785,1330-1374,1969-2012,2467-2470,2490-2492,2496,2507-2511
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/RowPosCheckpointManifest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-99
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvStateAccessorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 89-90,96,115-116
+fluss-client/src/main/java/org/apache/fluss/client/lookup/SecondaryIndexLookuper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-303
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/sink/writer/UpsertSinkWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22,27,32-33,39,46-47,49,64-68,76-77,86-90,96-133,139-142,144-148,151,157-171
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/AggregationContext.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,276-278
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/source/enumerator/FlinkSourceEnumerator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 55,159,280,313,332,352,435,460,482,524,569,594,625,659-664,734-736,1106-1107,1186,1202-1203
+fluss-rust/bindings/cpp/src/type_lowering.hpp
+  s_a3723a3d811ae2::t_09ab2956582e45 24,43-44,66-68,88,94-95,102,111-116
+fluss-client/src/main/java/org/apache/fluss/client/admin/FlussAdmin.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,40,98,133,718,725-730,735-740,1494-1524
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexSendBufferTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-116
+fluss-client/src/main/java/org/apache/fluss/client/write/RecordAccumulator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 29-30,65,357-369,418,428,438,443-444,619,624,628-630,632,664-667,825,850-851,884-895,928-1043,1160,1169,1178-1204,1239,1268-1285,1320,1445,1452,1467-1473,1487-1490,1492,1507-1508,1516-1521,1534-1559,1566-1567,1824-1825,1830-1831,1835,1932,1934
+website/docs/table-design/table-types/pk-table.md
+  s_a3723a3d811ae2::t_09ab2956582e45 6-8,80-241,492-495
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/FlussPositionIndexStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-227
+fluss-flink/fluss-flink-tiering/src/main/java/org/apache/fluss/flink/tiering/FlussLakeTiering.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,33,49-50,120,122,129-145,154,156
+fluss-server/src/test/java/org/apache/fluss/server/tablet/TabletServiceTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 53,170-171
+fluss-server/src/test/java/org/apache/fluss/server/kv/KvTabletSchemaEvolutionTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 178
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/CompletedSnapshotStoreManagerTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,34,374-375,391,394,396-398,405-408
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/LogFetchBuffer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 111-114,141-146
+fluss-client/src/test/java/org/apache/fluss/client/write/BucketRoutingTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33-34,326,424-492,702-791,891,1275
+fluss-server/src/main/java/org/apache/fluss/server/log/LocalLog.java
+  s_a3723a3d811ae2::t_09ab2956582e45 437-439,496,498-501
+website/docs/apis/python/api-reference.md
+  s_a3723a3d811ae2::t_09ab2956582e45 17-22,27,53,120,254-255,350-354
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/TableBucketWriteResultSerializer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,41-42,114-121,170-172,180-182
+fluss-common/src/main/java/org/apache/fluss/fs/utils/FileSystemUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-108
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexWindowBuilderTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-121
+fluss-server/src/main/java/org/apache/fluss/server/RpcServiceBase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 87,504-514,547,549,552-553
+fluss-server/src/main/java/org/apache/fluss/server/kv/rocksdb/ManagedMemoryConfigValidator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-64
+fluss-rust/bindings/elixir/lib/fluss/native.ex
+  s_a3723a3d811ae2::t_09ab2956582e45 136-141,143-146,157
+fluss-client/src/main/java/org/apache/fluss/client/lookup/LookupSender.java
+  s_a3723a3d811ae2::t_09ab2956582e45 32,36,46,62,67,224-225,257-264,266-269,717-757
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/testutils/IcebergTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22-25,27-28,33-34,95-122
+fluss-rust/bindings/python/README.md
+  s_a3723a3d811ae2::t_09ab2956582e45 21
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/LogFetcher.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33,60,64,116,137-157,437-442,519-520,588-589,601-603,614-617,719-721
+fluss-rust/crates/fluss/tests/test_fluss.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 35
+fluss-rust/bindings/cpp/Cargo.toml
+  s_a3723a3d811ae2::t_09ab2956582e45 23,29-32,39-42
+fluss-server/src/test/java/org/apache/fluss/server/index/IndexReplicationTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-179
+fluss-rust/bindings/cpp/src/table.cpp
+  s_a3723a3d811ae2::t_09ab2956582e45 579-609,629-632,880-884,963-966,1013-1014,1188-1192,1482,1487,1496-1503,1508,1566-1607,1620,1627,1679,2437,2699-2849,3087
+fluss-common/src/main/java/org/apache/fluss/lake/source/DataFileChanges.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-79
+fluss-rust/crates/fluss/src/record/mod.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 25,30
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergWriteResult.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20,22,33,46,52-60,64-74
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/TieringReaderMetricsRegistrar.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-53
+fluss-server/src/main/java/org/apache/fluss/server/index/IndexReplicationWindow.java
+  s_a3723a3d811ae2::t_09ab2956582e45 18-73,76-77,80-81,84-85,88-89,92-94,97-101,104-109,111,114-116,118-119,122-124,126-128
+website/docs/apis/rust/example/union-read.md
+  s_a3723a3d811ae2::t_09ab2956582e45 2,4,6-8,10-12,14-16,19,21-23,25-38,40-43,46-50,52-61
+fluss-gateway/openapi.yaml
+  s_a3723a3d811ae2::t_09ab2956582e45 221-227,882-888
+fluss-common/src/main/java/org/apache/fluss/metadata/AggFunctionType.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,118-119,124-125,127-128,130-132,134,136,206-207,212-224,267
+fluss-rust/bindings/python/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 192-193,198,234,363
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergTieringTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 65,85,190-207,263
+fluss-common/src/main/java/org/apache/fluss/rpc/protocol/ReadMode.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-56
+fluss-common/src/main/java/org/apache/fluss/lake/committer/LakeCommitRejectedException.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-39
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/RemotePendingFetch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26-27,41,53,63,87
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/tiering/source/TieringSourceReader.java
+  s_a3723a3d811ae2::t_09ab2956582e45 63,73,88
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/FsStagedBucketWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-99
+fluss-common/src/test/java/org/apache/fluss/lake/writer/WriterInitContextTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 68-70
+fluss-server/src/main/java/org/apache/fluss/server/kv/snapshot/DefaultCompletedKvSnapshotCommitter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 26,63,67-68,73-82
+fluss-client/src/main/java/org/apache/fluss/client/write/WriterClient.java
+  s_a3723a3d811ae2::t_09ab2956582e45 25,33,43,53,55,161-168,204-205,214-216,229-350,451-456,498-499
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/RemoteCompletedFetch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,27-29,32,51,63-65,75-90
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/FlinkTableSourceITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31-32,34,40,100,1089-1161
+fluss-rust/crates/fluss/src/row/mod.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 27,101-108,309-316
+fluss-rust/bindings/elixir/native/fluss_nif/DEPENDENCIES.rust.tsv
+  s_a3723a3d811ae2::t_09ab2956582e45 193-194,199,228,359
+fluss-common/src/main/java/org/apache/fluss/utils/json/SchemaJsonSerde.java
+  s_a3723a3d811ae2::t_09ab2956582e45 33-34,44-46,108-127,159-172,193-205
+fluss-client/src/main/java/org/apache/fluss/client/metadata/DeletionVectors.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-118
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/utils/TestUpsertWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,72-75
+fluss-rust/crates/fluss/src/rpc/server_connection.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 30-31,33-34,55-56,100-146,357-358,370-371,375-376,403,407-419,529-543,555-570,575-579,608,614-617,632-635,655,874-881,1992-2038,2370-2375,2379-2392,2394-2395,2398-2418,2738-3123
+fluss-common/src/main/java/org/apache/fluss/lake/writer/StagedBucketProvider.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-35
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/RowMerger.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,37-42,48-50,52,55-60
+website/docs/apis/java/index.md
+  s_a3723a3d811ae2::t_09ab2956582e45 555-559
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/catalog/FlinkCatalogITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 192-209,361-399
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 44,202,343
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/PositionIndexStoreTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-75
+fluss-server/src/test/java/org/apache/fluss/server/log/LocalLogTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 609-620
+fluss-client/src/main/java/org/apache/fluss/client/write/ArrowLogWriteBatch.java
+  s_a3723a3d811ae2::t_09ab2956582e45 55,99,103-105,109-114,116-118,135,138
+fluss-server/src/main/java/org/apache/fluss/server/kv/rowmerger/aggregate/AggregateFieldsProcessor.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-21,32,423-599
+fluss-client/src/main/java/org/apache/fluss/client/tiering/TieringSplit.java
+  s_a3723a3d811ae2::t_09ab2956582e45 37,51,72-73,83-84,97,166-173,219-220,232-233
+website/docs/apis/python/error-handling.md
+  s_a3723a3d811ae2::t_09ab2956582e45 55,70-71,74,97-101
+fluss-rust/crates/fluss/src/row/column_vector.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 25,27,35-36,90-95,135-142,149-167,180,183,190-195,233,241-248,262-281,336,493-522
+fluss-server/src/main/java/org/apache/fluss/server/kv/SystemKvCodec.java
+  s_a3723a3d811ae2::t_09ab2956582e45 64,76,82-89,94,111,192,198-204,206,246-263,275,277-364
+fluss-common/src/test/java/org/apache/fluss/record/KvRecordTestUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 85-136,219-221
+fluss-common/src/test/java/org/apache/fluss/fs/utils/FileSystemUtilsTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-135
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/tiering/source/enumerator/TieringSourceEnumeratorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 65,114-124,126-127,135-142,223-224,230-231,233,235,237,240-249,253-254,341,348-349,428,435-436,514,521-522,726,732,741-742,851,857,866-867,1016-1035
+fluss-rust/crates/fluss/src/rpc/message/get_latest_kv_snapshots.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 38
+fluss-rust/BUILD.bazel
+  s_a3723a3d811ae2::t_09ab2956582e45 1-33
+fluss-lake/fluss-lake-iceberg-common/src/test/resources/golden/iceberg-write-result/v2-iceberg-1.12.json
+  s_a3723a3d811ae2::t_09ab2956582e45 1
+fluss-client/src/main/java/org/apache/fluss/client/utils/MetadataUtils.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,37,49,54,105-128,157,199-202,214-221,233,361,370-371,385-465
+fluss-common/src/main/java/org/apache/fluss/lake/deletionvectors/index/FsIndexDeltaWriter.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-202
+fluss-server/src/main/java/org/apache/fluss/server/kv/partialupdate/PartialUpdater.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,28-30,35,37,39,43-45,51-52,56-57,59-65,67,71-78,80-84,88,91,100-110,113,124-138,140-141,143-144,146-157,163-165,167,173-191,193,201,226-273
+fluss-lake/fluss-lake-iceberg-common/src/test/java/org/apache/fluss/lake/iceberg/tiering/IcebergDeletionVectorWriterTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-1088
+fluss-rust/crates/fluss/src/metadata/datatype.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 47,72,138,157,216,884-919,1192-1194
+fluss-rpc/src/main/proto/FlussApi.proto
+  s_a3723a3d811ae2::t_09ab2956582e45 290,320-331,571,575,593,864-865,1098-1118,1302,1304-1307,1337-1353,1674-1676,1989-1993
+fluss-client/src/main/java/org/apache/fluss/client/lookup/AbstractLookuper.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,33,68-92
+fluss-rust/Cargo.lock
+  s_a3723a3d811ae2::t_d5a1af9d23ba40 376-377,411-449,665-673,1427-1432,1450-1463,1698,1700-1702,1764-1765,1771,1781,1792,3432-3440,3877-3906,3963-3972,4601-4614,4963-4971,7070-7087,7104-7112
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/FlinkConnectorOptions.java
+  s_a3723a3d811ae2::t_09ab2956582e45 111-118,173-183,289-298,372-373,447-452,461-487
+fluss-rust/bindings/cpp/CMakeLists.txt
+  s_a3723a3d811ae2::t_09ab2956582e45 55,150-155,201-209,276-278
+fluss-lake/fluss-lake-iceberg-1.12/src/main/resources/META-INF/services/org.apache.fluss.lake.iceberg.IcebergVersionAdapter
+  s_a3723a3d811ae2::t_09ab2956582e45 1,17,19
+fluss-server/src/test/java/org/apache/fluss/server/coordinator/CoordinatorEventProcessorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,74,712,744,761,1347-1400,1482
+fluss-server/src/main/java/org/apache/fluss/server/kv/snapshot/ZooKeeperCompletedSnapshotHandleStore.java
+  s_a3723a3d811ae2::t_09ab2956582e45 22,24,81,84,88-89,93-95,100-105,107
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/LogTieringTask.java
+  s_a3723a3d811ae2::t_09ab2956582e45 142-145,148
+fluss-client/src/main/java/org/apache/fluss/client/write/IdempotenceManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 23,39,67,74-83,89-90,92,104-165,222-237,255-259,328-333,397,399-401,405-406,408,410,414,416-417
+fluss-lake/fluss-lake-iceberg-common/src/main/java/org/apache/fluss/lake/iceberg/tiering/IcebergCommittable.java
+  s_a3723a3d811ae2::t_09ab2956582e45 43,54,59,72-76,97,113-118,130-131
+fluss-flink/fluss-flink-common/src/main/java/org/apache/fluss/flink/row/OperationType.java
+  s_a3723a3d811ae2::t_09ab2956582e45 24,31,47-48
+fluss-common/src/main/java/org/apache/fluss/metadata/AggFunctions.java
+  s_a3723a3d811ae2::t_09ab2956582e45 48-54
+fluss-rust/crates/fluss-lake/src/streaming/discovery.rs
+  s_a3723a3d811ae2::t_09ab2956582e45 22,343,364,435
+fluss-spark/fluss-spark-common/src/main/scala/org/apache/fluss/spark/tiering/TieringTaskResult.scala
+  s_a3723a3d811ae2::t_09ab2956582e45 47-48,58-59,76-78,95-96
+fluss-common/src/main/java/org/apache/fluss/lake/source/RowWithPosResult.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-60
+fluss-server/src/main/java/org/apache/fluss/server/metrics/group/TabletServerMetricGroup.java
+  s_a3723a3d811ae2::t_09ab2956582e45 37,83,90-93,98-100,163-164,176,180-182,189-207,225,240-260,361-370
+fluss-server/src/main/java/org/apache/fluss/server/kv/prewrite/KvPreWriteBuffer.java
+  s_a3723a3d811ae2::t_09ab2956582e45 92-94,137-138,140-141,150,157-158,160-167,175,178-179,194-195,404-405,418-419,424,430,451-455,478,487-488,502-503
+fluss-common/src/test/java/org/apache/fluss/utils/json/SchemaJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 27-28,35,160-163,219-260
+website/docs/apis/rust/api-reference.md
+  s_a3723a3d811ae2::t_09ab2956582e45 16-21,26,46,48,52-58,88-89,110-117,123-131,156,190-191,195,198-199,239-241,274-276,305,339-340,342,344,348-359,376-377,429,431,449,520,535,544-545,698,705-711,829
+fluss-server/src/main/java/org/apache/fluss/server/kv/snapshot/KvTabletSnapshotTarget.java
+  s_a3723a3d811ae2::t_09ab2956582e45 43,45,74-75,114-115,133-134,152,247-254,258-259,332-341,345
+fluss-server/src/main/java/org/apache/fluss/server/replica/ReplicaManager.java
+  s_a3723a3d811ae2::t_09ab2956582e45 45,70,92,97,104,142,189-190,207,252,342,344,392-403,409-413,634-636,645-647,705-707,759-764,854,861-866,911,922-974,1521-1523,1600,1629-1634,1824,1831,1856,1901,2006,2035-2037,2062,2074,2091-2095,2097-2100,2102,2115,2117,2122-2126,2128-2129,2131-2136,2139,2141-2146,2226,2230-2231,2233,2236-2242,2245-2252,2271,2273-2274,2401-2402,2429-2432,2435,2489,2497-2501,2503-2504,2507,2546,2702,2704-2710,2719,2748-2749,2761-2762,2912-2932,2934
+fluss-client/src/test/java/org/apache/fluss/client/table/FlussTableITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 31,33,39-40,43,57,61,64-66,84,91-92,106,321-464,1143-1230,2459-2693
+fluss-client/src/main/java/org/apache/fluss/client/tiering/TieringSplitGenerator.java
+  s_a3723a3d811ae2::t_09ab2956582e45 47-50,191-192,198-200,218,234-235,254-255,289-290,311-315,326-330,342-346,363-364,382-387,397-402
+website/docs/apis/python/example/primary-key-tables.md
+  s_a3723a3d811ae2::t_09ab2956582e45 63-90,109
+fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/LogScannerImplTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 35,119-120
+fluss-rpc/src/main/java/org/apache/fluss/rpc/netty/client/ServerConnection.java
+  s_a3723a3d811ae2::t_09ab2956582e45 30,37,39,84,88,91,181-189,232,350,368,370-373,376-403,406,408-418,420-423,427-428,431-435,437-451,453-457,462-502,516-527,636,695-698,733-735,737-759,770
+fluss-server/src/test/java/org/apache/fluss/server/kv/PutIndexRecoveryITCase.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-293
+fluss-lake/fluss-lake-iceberg-common/src/test/resources/golden/iceberg-committable/v2.json
+  s_a3723a3d811ae2::t_09ab2956582e45 1
+fluss-common/src/test/java/org/apache/fluss/lake/deletionvectors/index/TestingRegisteredIndexDeltas.java
+  s_a3723a3d811ae2::t_09ab2956582e45 10,19,21-28,30-33,37-86,88-112,116-117,120-122
+fluss-flink/fluss-flink-common/src/test/java/org/apache/fluss/flink/source/IndexesFlinkTableSourceTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-52
+fluss-server/src/main/java/org/apache/fluss/server/metrics/group/TableMetricGroup.java
+  s_a3723a3d811ae2::t_09ab2956582e45 20-21,37,44,46,52,67-69,117-144,159-161
+fluss-server/src/main/java/org/apache/fluss/server/kv/deletionvectors/BucketDeletionVectors.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-76
+fluss-client/src/test/java/org/apache/fluss/client/write/DynamicPartitionCreatorTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 1-176
+fluss-server/src/test/java/org/apache/fluss/server/zk/data/lake/LakeTableJsonSerdeTest.java
+  s_a3723a3d811ae2::t_09ab2956582e45 21,89-106,108,127-128
+website/docs/table-design/data-formats.md
+  s_a3723a3d811ae2::t_09ab2956582e45 3
+helm/templates/sts-coordinator.yaml
+  s_a3723a3d811ae2::t_09ab2956582e45 50-51,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "0dfb303fa6b782a149e13dc5b1b957b4f47eb5a3",
+  "prompts": {},
+  "sessions": {
+    "s_07d591abdc1f84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18171-861d-7c30-81f2-2caf7fc4e801",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_a3723a3d811ae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b6f8-7428-73a2-b461-f07378af7c64",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    },
+    "s_fa4514462c6bed": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-0a066539-cbe4-49e2-a820-6952bcfa135c",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
