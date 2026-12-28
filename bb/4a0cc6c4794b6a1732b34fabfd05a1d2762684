@@ -1,0 +1,30 @@
+fluss-common/src/test/java/org/apache/fluss/metadata/TableSchemaTest.java
+  s_8dbfa0625a763a::t_7ead6147e38c0b 536-553
+fluss-common/src/main/java/org/apache/fluss/metadata/Schema.java
+  s_f548d2577510f2::t_4922a62c348af9 1154
+  s_f548d2577510f2::t_7650e6b629c7bf 223-226,1144,1147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "bb4a0cc6c4794b6a1732b34fabfd05a1d2762684",
+  "prompts": {},
+  "sessions": {
+    "s_8dbfa0625a763a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bc7d-6604-7cd0-ba97-294ab5ec92c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    },
+    "s_f548d2577510f2": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2bc86-bc78-7558-9250-ad193fab6aa7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}
