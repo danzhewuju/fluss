@@ -1,0 +1,22 @@
+fluss-common/src/test/java/org/apache/fluss/record/LogRecordBatchStatisticsTest.java
+  s_ab4a4abba811b4::t_7cc904a91fd708 24-26,37,42,66-73,76-79,82,90-91
+  s_ab4a4abba811b4::t_4f8d312dec5a12 74-75,80-81,83-89
+fluss-common/src/main/java/org/apache/fluss/predicate/StartsWith.java
+  s_ab4a4abba811b4::t_19f23efe239f10 56-59,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "de853a37ace329105465a1c733d0d1021fedb638",
+  "prompts": {},
+  "sessions": {
+    "s_ab4a4abba811b4": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-f7a0297f-9b51-42f6-9abe-7d076e6d44a0",
+        "model": "kiro/gpt-6.2-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}
