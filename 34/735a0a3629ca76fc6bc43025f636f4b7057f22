@@ -1,0 +1,21 @@
+fluss-client/src/test/java/org/apache/fluss/client/table/scanner/VariantCastsTest.java
+  s_77892a57f76225::t_3da8f6d17c46e9 94-106
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/VariantCasts.java
+  s_77892a57f76225::t_77cbecd2437ffe 50-51,248-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "34735a0a3629ca76fc6bc43025f636f4b7057f22",
+  "prompts": {},
+  "sessions": {
+    "s_77892a57f76225": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2bc97-dc92-7573-baf7-0d9bc92772ff",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}
